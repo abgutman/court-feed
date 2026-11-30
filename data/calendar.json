@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T03:25:28.584617+00:00",
+  "generated": "2026-11-30T15:20:28.811795+00:00",
   "edpa": [
     {
       "court": "EDPA",
@@ -96,7 +96,7 @@
       "caption": "BESTMAN v. CITY OF PHILADELPHI",
       "judge": "DISTRICT JUDGE BAYLSON",
       "city": "Philadelphia",
-      "courtroom": "Courtroom 3A",
+      "courtroom": "Courtroom 17B",
       "hearing_type": "Jury Selection",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633323"
     },
@@ -107,7 +107,7 @@
       "caption": "BESTMAN v. CITY OF PHILADELPHI",
       "judge": "DISTRICT JUDGE BAYLSON",
       "city": "Philadelphia",
-      "courtroom": "Courtroom 3A",
+      "courtroom": "Courtroom 17B",
       "hearing_type": "Trial Date",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633323"
     },
@@ -261,7 +261,7 @@
       "caption": "JOHNSON v. PHILADELPHIA et al",
       "judge": "DISTRICT JUDGE BAYLSON",
       "city": "Philadelphia",
-      "courtroom": "Courtroom TBD",
+      "courtroom": "Courtroom 17B",
       "hearing_type": "Motion Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?636380"
     },
@@ -1874,17 +1874,6 @@
     {
       "court": "EDPA",
       "datetime": "12/08/2026 09:30AM",
-      "case_number": "26-cv-5318",
-      "caption": "FULLER v. DOLLAR TREE, INC. D/",
-      "judge": "DISTRICT JUDGE SLOMSKY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 5D",
-      "hearing_type": "Arbitration Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?658755"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/08/2026 09:30AM",
       "case_number": "26-cr-0071",
       "caption": "USA v. HILL",
       "judge": "DISTRICT JUDGE WEILHEIMER",
@@ -2739,6 +2728,17 @@
       "courtroom": "Courtroom 8B",
       "hearing_type": "Sentencing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?646281"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/11/2026 10:00AM",
+      "case_number": "26-cv-1840",
+      "caption": "VANDERMAY v. WAWA, INC.",
+      "judge": "MAGISTRATE JUDGE REID",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 3C",
+      "hearing_type": "Settlement Conference",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651636"
     },
     {
       "court": "EDPA",
