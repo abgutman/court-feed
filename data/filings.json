@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-02T04:23:02.792712+00:00",
+  "generated": "2026-12-03T04:56:23.669125+00:00",
   "filings": [
-    {
-      "type": "filing",
-      "court": "SCOTUS",
-      "docket": "26-6127",
-      "caption": "Mia Grav v. Leanne Litwin, Judge, Court of Common Pleas, Philadelphia County, et al.",
-      "status": "Cert Petition",
-      "filing_date": "11/10/2026",
-      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-6127.html",
-      "lower_court": "United States Court of Appeals for the Third Circuit",
-      "lower_court_docket": "(25-3314)",
-      "case_type": "IFP"
-    },
     {
       "type": "filing",
       "court": "SCOTUS",
@@ -99,6 +87,116 @@
     }
   ],
   "opinions": [
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 106 EM 2026",
+      "caption": "Williams, T., Pet. v. Bailey, A.",
+      "author": "Per Curiam",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/106EM2026 - 107018811383377304.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/106EM2026 - 107018811383377304.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 234 EAL 2026",
+      "caption": "Commonwealth v. Johnson, E., Pet.",
+      "author": "Per Curiam",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/234EAL2026 - 107018909383389771.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/234EAL2026 - 107018909383389771.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 233 EAL 2026",
+      "caption": "Commonwealth v. Johnson, E., Pet.",
+      "author": "Per Curiam",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/233EAL2026 - 107018908383389771.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/233EAL2026 - 107018908383389771.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 232 EAL 2026",
+      "caption": "Commonwealth v. Johnson, E., Pet.",
+      "author": "Per Curiam",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/232EAL2026 - 107018907383389771.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/232EAL2026 - 107018907383389771.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 219 WAL 2026",
+      "caption": "Commonwealth v. Smith, A., Pet.",
+      "author": "Per Curiam",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/219WAL2026 - 107018591383360092.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/219WAL2026 - 107018591383360092.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 167 WAL 2026",
+      "caption": "Commonwealth v. Stribling-Jackson, T., Pet.",
+      "author": "Per Curiam",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/167WAL2026 - 107019161383428448.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/167WAL2026 - 107019161383428448.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 2803 DD3",
+      "caption": "ODC, Pet. v. Matthew J. Zeigler",
+      "author": "Per Curiam",
+      "pub_date": "Tue, 01 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/2803dd3-4.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/2803dd3-4.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 263 MM 2026",
+      "caption": "Francis, R., Pet. v. Francis, N.",
+      "author": "Per Curiam",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/263MM2026 - 107019013383403248.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/263MM2026 - 107019013383403248.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 3223 DD3",
+      "caption": "In the Matter of: Daniel Carl Minium",
+      "author": "Per Curiam",
+      "pub_date": "Tue, 01 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/3223DD3 - 107016883383186542.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/3223DD3 - 107016883383186542.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 3222 DD3",
+      "caption": "In the Matter of: Price Joseph Felker",
+      "author": "Per Curiam",
+      "pub_date": "Tue, 01 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/3222DD3 - 107016862383185325.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/3222DD3 - 107016862383185325.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 437 MAL 2026",
+      "caption": "Commonwealth v. King, L., Pet.",
+      "author": "Per Curiam",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/437MAL2026 - 107019154383427685.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/437MAL2026 - 107019154383427685.pdf"
+    },
     {
       "type": "opinion",
       "court": "PA Supreme Court",
@@ -451,53 +549,93 @@
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 67 RST 2026",
-      "caption": "In the Matter of: Jane Howard-Martin",
-      "author": "Per Curiam",
-      "pub_date": "Wed, 25 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/67RST2026 - 107012810382690688.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/67RST2026 - 107012810382690688.pdf"
+      "court": "PA Superior Court",
+      "docket": "",
+      "caption": "Judgment Lists",
+      "author": "",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/120226 E.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/120226 E.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 1062 Supreme Court Rules",
-      "caption": "In Re: Designation of Chair and Vice Chair of the Continuing Judicial Education Board of Judges",
-      "author": "Per Curiam",
-      "pub_date": "Wed, 25 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 107012965382701818.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 107012965382701818.pdf"
+      "court": "PA Superior Court",
+      "docket": "",
+      "caption": "Judgment Lists",
+      "author": "",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/120226 M.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/120226 M.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 1061 Supreme Court Rules",
-      "caption": "In Re: Reappointment to Continuing Judicial Education Board of Judges",
-      "author": "Per Curiam",
-      "pub_date": "Wed, 25 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 107012944382700509.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/Order Entered - 107012944382700509.pdf"
+      "court": "PA Superior Court",
+      "docket": "",
+      "caption": "Judgment Lists",
+      "author": "",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/120226 W.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/120226 W.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 427 MAL 2026 (Granted)",
-      "caption": "Musika, J., et al., Pets. v. Gopez, J., et al.",
-      "author": "Per Curiam",
-      "pub_date": "Wed, 25 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/427MAL2026 - 107013145382716699.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/427MAL2026 - 107013145382716699.pdf"
+      "court": "PA Superior Court",
+      "docket": "No. 110 WDM 2026",
+      "caption": "Com. v. Billotte, A.",
+      "author": "Stevens, P.J.E.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-M05005-26o - 107019060383410731.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-M05005-26o - 107019060383410731.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 508 MAL 2026",
-      "caption": "Garavelas, L. v. Garavelas, C., Pet.",
-      "author": "Per Curiam",
-      "pub_date": "Wed, 25 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/508MAL2026 - 107012689382673177.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/508MAL2026 - 107012689382673177.pdf"
+      "court": "PA Superior Court",
+      "docket": "No. 1643 EDA 2025",
+      "caption": "Com. v. Lyons, M.",
+      "author": "Sullivan, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S25008-26m - 107018954383396739.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S25008-26m - 107018954383396739.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Superior Court",
+      "docket": "No. 3024 EDA 2025",
+      "caption": "Com. v. Savage, T.",
+      "author": "Olson, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S32018-26m - 107018601383362955.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S32018-26m - 107018601383362955.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Superior Court",
+      "docket": "No. 3024 EDA 2025",
+      "caption": "Com. v. Savage, T.",
+      "author": "Stevens, P.J.E.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S32018-26cdm - 107018601383364877.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S32018-26cdm - 107018601383364877.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Superior Court",
+      "docket": "No. 443 MDA 2026",
+      "caption": "Com. v. Alloway, R.,Jr.",
+      "author": "Sullivan, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S38045-26m - 107018861383384898.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S38045-26m - 107018861383384898.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Superior Court",
+      "docket": "No. 805 WDA 2026",
+      "caption": "McDonnell, M. v. Power House Subs",
+      "author": "Kunselman, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A29020-26jo - 107019123383419476.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-A29020-26jo - 107019123383419476.pdf"
     },
     {
       "type": "opinion",
@@ -981,63 +1119,103 @@
     },
     {
       "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 1065 MDA 2025",
-      "caption": "Com. v. Curry-Davis, L.",
-      "author": "Sullivan, J.",
-      "pub_date": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S38039-26m - 107014558382944169.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S38039-26m - 107014558382944169.pdf"
+      "court": "PA Commonwealth Court",
+      "docket": "1098 C.D. 2025",
+      "caption": "Lucid Group USA, Inc. v. State Board of Vehicle Manufacturers, Dealers and Salespersons",
+      "author": "Leadbetter, President Judge Emerita",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1098CD25_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1098CD25_12-2-2026.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 941 MDA 2026",
-      "caption": "Com. v. Trimboli, C., Jr.",
-      "author": "Stabile, J.",
-      "pub_date": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S41009-26m - 107014502382937411.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S41009-26m - 107014502382937411.pdf"
+      "court": "PA Commonwealth Court",
+      "docket": "535 C.D. 2025",
+      "caption": "LFT Realty Group, Inc. v. R. T. McNatt (WCAB)",
+      "author": "Covey, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/535CD25_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/535CD25_12-2-2026.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 427 MDA 2026",
-      "caption": "Com. v. Smith, T.",
-      "author": "Stabile, J.",
-      "pub_date": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S41008-26m - 107014445382928554.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S41008-26m - 107014445382928554.pdf"
+      "court": "PA Commonwealth Court",
+      "docket": "551 C.D. 2025",
+      "caption": "J. Gatling v. UCBR",
+      "author": "Covey, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/551CD25_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/551CD25_12-2-2026.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 402 MDA 2026",
-      "caption": "Com. v. Johnson, L.",
-      "author": "Stabile, J.",
-      "pub_date": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S41006-26m - 107014456382930557.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S41006-26m - 107014456382930557.pdf"
+      "court": "PA Commonwealth Court",
+      "docket": "980 C.D. 2025",
+      "caption": "Protect PT v. ZHB of Penn Twp. and EQT Artemis Midstream, LLC",
+      "author": "Fizzano Cannon, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/980CD25_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/980CD25_12-2-2026.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 33 MDA 2026",
-      "caption": "Com. v. Undheim, R.",
-      "author": "Stabile, J.",
-      "pub_date": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A20026-26m - 107014511382940137.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-A20026-26m - 107014511382940137.pdf"
+      "court": "PA Commonwealth Court",
+      "docket": "1131 C.D. 2025",
+      "caption": "B. Hairston v. Pa. DOC, et al.",
+      "author": "Wallace, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1131CD25_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1131CD25_12-2-2026.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 1550 MDA 2025",
-      "caption": "Com. v. Holmes, G.",
-      "author": "Olson, J.",
-      "pub_date": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S21029-26m - 107014635382956403.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S21029-26m - 107014635382956403.pdf"
+      "court": "PA Commonwealth Court",
+      "docket": "1370 C.D. 2025",
+      "caption": "D. S. Houck v. Comm. of Pa., Dept. of Transportation, Bur. of Driver Licensing",
+      "author": "Wallace, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1370CD25_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1370CD25_12-2-2026.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Commonwealth Court",
+      "docket": "453 M.D. 2024",
+      "caption": "C. Nguyen v. B. Jones, Berks Co. Clerk of Courts",
+      "author": "Wolf, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/453MD24_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/453MD24_12-2-2026.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Commonwealth Court",
+      "docket": "192 C.D. 2025",
+      "caption": "K. P. Peifer, Jr. v. UCBR",
+      "author": "Wolf, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/192CD25_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/192CD25_12-2-2026.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Commonwealth Court",
+      "docket": "86 C.D. 2025",
+      "caption": "J. Scott v. PPB",
+      "author": "Tsai, J.",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/86CD25_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/86CD25_12-2-2026.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Commonwealth Court",
+      "docket": "1312 C.D. 2020",
+      "caption": "JUNS, Inc. v. PLCB",
+      "author": "Leadbetter, President Judge Emerita",
+      "pub_date": "Wed, 02 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1312CD20_12-2-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1312CD20_12-2-2026.pdf"
     },
     {
       "type": "opinion",
@@ -1192,6 +1370,66 @@
       "guid": "ca3-25-2207-252207p.pdf",
       "precedential": true,
       "origin": "USDC for the District of New Jersey"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-2138",
+      "caption": "Jason Jorjani v. New Jersey Institute of Technology",
+      "author": "",
+      "pub_date": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/262138np.pdf",
+      "guid": "ca3-26-2138-262138np.pdf",
+      "precedential": false,
+      "origin": "USDC for the District of New Jersey"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-3537",
+      "caption": "USA v. Michael Hochman",
+      "author": "",
+      "pub_date": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253537np.pdf",
+      "guid": "ca3-25-3537-253537np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Eastern District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-3450",
+      "caption": "USA v. Brandon Rollines",
+      "author": "",
+      "pub_date": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253450np.pdf",
+      "guid": "ca3-25-3450-253450np.pdf",
+      "precedential": false,
+      "origin": "USDC for the District of New Jersey"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-3242",
+      "caption": "Flavia Stovall v. James Grazioli",
+      "author": "",
+      "pub_date": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253242np.pdf",
+      "guid": "ca3-25-3242-253242np.pdf",
+      "precedential": false,
+      "origin": "USDC for the District of New Jersey"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "24-2957",
+      "caption": "Mark Vitalis v. Sun Constructors Inc.",
+      "author": "",
+      "pub_date": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/242957np.pdf",
+      "guid": "ca3-24-2957-242957np.pdf",
+      "precedential": false,
+      "origin": "USDC for the District Court of the Virgin Islands"
     },
     {
       "type": "opinion",
