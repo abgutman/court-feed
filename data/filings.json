@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T05:54:35.582112+00:00",
+  "generated": "2026-12-04T14:45:29.135888+00:00",
   "filings": [
     {
       "type": "filing",
@@ -585,6 +585,33 @@
       "status": "Active",
       "filing_date": "12/03/2026",
       "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3292 EDA 2026&dnh=j3mrAjBgnrXwyF%2BTDzryRA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3293 EDA 2026",
+      "caption": "In Re: Est. of G. Reiff",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3293 EDA 2026&dnh=C3WGMF8nIbBMP9%2FFisDxiA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3294 EDA 2026",
+      "caption": "In Re: Est. of G. Reiff",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3294 EDA 2026&dnh=rxiJI%2B3KRElgKBYLIyzxzQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3295 EDA 2026",
+      "caption": "Manna, K. v. 9th and Lloyd",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3295 EDA 2026&dnh=R9m5iw%2FMLaalBBXdLEjAEQ%3D%3D"
     },
     {
       "type": "filing",
@@ -2136,6 +2163,16 @@
       "type": "opinion",
       "court": "PA Superior Court",
       "docket": "",
+      "caption": "Reargument Table",
+      "author": "",
+      "pub_date": "Fri, 04 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/WestReport120426.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/WestReport120426.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Superior Court",
+      "docket": "",
       "caption": "Judgment Lists",
       "author": "",
       "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
@@ -2714,13 +2751,13 @@
     },
     {
       "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 776 EDA 2026",
-      "caption": "Com. v. Carey, K.",
-      "author": "Olson, J.",
-      "pub_date": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S32030-26m - 107015185383024322.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S32030-26m - 107015185383024322.pdf"
+      "court": "PA Commonwealth Court",
+      "docket": "203 C.D. 2025",
+      "caption": "J. Gowans v. UCBR",
+      "author": "Wolf, J.",
+      "pub_date": "Fri, 04 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/203CD25_12-4-2026.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/203CD25_12-4-2026.pdf"
     },
     {
       "type": "opinion",

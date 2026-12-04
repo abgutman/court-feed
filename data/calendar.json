@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T05:56:14.448275+00:00",
+  "generated": "2026-12-04T14:47:05.885116+00:00",
   "edpa": [
     {
       "court": "EDPA",
@@ -99,6 +99,17 @@
       "courtroom": "Courtroom 11A",
       "hearing_type": "Motion Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659020"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/04/2026 01:30PM",
+      "case_number": "26-mj-2336",
+      "caption": "USA v. VIDEZ-MARCOS",
+      "judge": "MAGISTRATE JUDGE REID",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 5A",
+      "hearing_type": "Detention Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666022"
     },
     {
       "court": "EDPA",
@@ -1445,17 +1456,6 @@
     {
       "court": "EDPA",
       "datetime": "12/14/2026 10:00AM",
-      "case_number": "25-cv-0406",
-      "caption": "HOWELL v. CITY OF PHILADELPHIA",
-      "judge": "DISTRICT JUDGE SANCHEZ",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 14B",
-      "hearing_type": "Pretrial Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?632582"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/14/2026 10:00AM",
       "case_number": "26-cr-0275",
       "caption": "USA v. PENA",
       "judge": "DISTRICT JUDGE WOLSON",
@@ -1848,6 +1848,17 @@
       "courtroom": "Courtroom 13A",
       "hearing_type": "Motion Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?634998"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/15/2026 03:00PM",
+      "case_number": "26-cr-0137",
+      "caption": "USA v. SAHKO",
+      "judge": "DISTRICT JUDGE COSTELLO",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 6A",
+      "hearing_type": "Change of Plea Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651911"
     },
     {
       "court": "EDPA",
