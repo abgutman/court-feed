@@ -1,20 +1,9 @@
 {
-  "generated": "2026-12-09T12:44:48.983605+00:00",
+  "generated": "2026-12-10T04:08:21.491699+00:00",
   "edpa": [
     {
       "court": "EDPA",
-      "datetime": "12/09/2026 09:00AM",
-      "case_number": "25-cr-0468",
-      "caption": "USA v. JARVIS",
-      "judge": "DISTRICT JUDGE MURPHY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 11A",
-      "hearing_type": "Jury Selection",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?645599"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 09:30AM",
+      "datetime": "12/10/2026 09:30AM",
       "case_number": "25-cr-0529",
       "caption": "USA v. WILLIAMS",
       "judge": "DISTRICT JUDGE BARTLE",
@@ -22,270 +11,6 @@
       "courtroom": "Courtroom 16A",
       "hearing_type": "Jury Trial",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?647505"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 09:30AM",
-      "case_number": "25-cv-3720",
-      "caption": "VELAZQUEZ v. CITY OF PHILADELP",
-      "judge": "MAGISTRATE JUDGE GOLDNER CINQUANTO",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 3D",
-      "hearing_type": "Settlement Conference",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?640638"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 09:30AM",
-      "case_number": "26-cv-0996",
-      "caption": "GRAVES v. TRANSUNION LLC et al",
-      "judge": "DISTRICT JUDGE KEARNEY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 6B",
-      "hearing_type": "Pretrial Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?649968"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 09:30AM",
-      "case_number": "25-cr-0141",
-      "caption": "USA v. WARREN",
-      "judge": "DISTRICT JUDGE WOLSON",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 12B",
-      "hearing_type": "Jury Trial",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?635924"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 10:00AM",
-      "case_number": "18-cr-0530",
-      "caption": "USA v. CRAWLEY",
-      "judge": "DISTRICT JUDGE BAYLSON",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 10B",
-      "hearing_type": "Revocation Superv Rls-FinalHrg",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?549775"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 10:00AM",
-      "case_number": "25-cr-0355",
-      "caption": "USA v. ROSADO",
-      "judge": "DISTRICT JUDGE COSTELLO",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 6A",
-      "hearing_type": "Change of Plea Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?642386"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 10:00AM",
-      "case_number": "26-cr-0114",
-      "caption": "USA v. HOPKINS",
-      "judge": "DISTRICT JUDGE GALLAGHER",
-      "city": "Allentown",
-      "courtroom": "Cahn 4B",
-      "hearing_type": "Status Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651287"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 10:00AM",
-      "case_number": "24-cr-0023",
-      "caption": "USA v. BURCH",
-      "judge": "DISTRICT JUDGE HODGE",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 15A",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?617934"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 10:00AM",
-      "case_number": "26-cv-8878",
-      "caption": "PEREZ v. CRUZ et al",
-      "judge": "DISTRICT JUDGE WEILHEIMER",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 7B",
-      "hearing_type": "Miscellaneous Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665824"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 10:30AM",
-      "case_number": "24-cr-0219",
-      "caption": "USA v. DIAZ",
-      "judge": "DISTRICT JUDGE QUINONES ALEJANDRO",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 8B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?622826"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 10:30AM",
-      "case_number": "24-cv-2527",
-      "caption": "Burke v. Loparex LLC",
-      "judge": "DISTRICT JUDGE SLOMSKY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 13A",
-      "hearing_type": "Motion Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?623220"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 11:00AM",
-      "case_number": "26-cv-1537",
-      "caption": "HACKETT, JR. v. SILVERCARE NUR",
-      "judge": "DISTRICT JUDGE DIAMOND",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 14A",
-      "hearing_type": "Motion Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651039"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 11:00AM",
-      "case_number": "26-cv-1537",
-      "caption": "HACKETT, JR. v. SILVERCARE NUR",
-      "judge": "DISTRICT JUDGE DIAMOND",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 14A",
-      "hearing_type": "Status Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651039"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 11:00AM",
-      "case_number": "26-cr-0451",
-      "caption": "USA v. RASULOV",
-      "judge": "DISTRICT JUDGE DIAMOND",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 14A",
-      "hearing_type": "Pretrial Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662373"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 12:15PM",
-      "case_number": "23-cr-0489",
-      "caption": "USA v. RODRIGUEZ ANGELES",
-      "judge": "DISTRICT JUDGE KEARNEY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 6B",
-      "hearing_type": "Revocation Superv Rls-FinalHrg",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?615794"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 12:30PM",
-      "case_number": "26-cr-0023",
-      "caption": "USA v. TERRY",
-      "judge": "DISTRICT JUDGE QUINONES ALEJANDRO",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 8B",
-      "hearing_type": "Change of Plea Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648440"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 01:00PM",
-      "case_number": "26-cv-5474",
-      "caption": "Morales v. Thomas et al",
-      "judge": "DISTRICT JUDGE MARSTON",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 16B",
-      "hearing_type": "Pretrial Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659026"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 01:00PM",
-      "case_number": "26-cv-8581",
-      "caption": "CARTER v. THE GIANT COMPANY LL",
-      "judge": "DISTRICT JUDGE SANCHEZ",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 14B",
-      "hearing_type": "Pretrial Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665187"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 01:30PM",
-      "case_number": "26-cr-0601",
-      "caption": "USA v. MORALES",
-      "judge": "MAGISTRATE JUDGE CARLOS",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 5A",
-      "hearing_type": "Detention Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666304"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 01:30PM",
-      "case_number": "26-cr-0559",
-      "caption": "USA v. ISAEV",
-      "judge": "DISTRICT JUDGE DIAMOND",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 14A",
-      "hearing_type": "Change of Plea Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664695"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 02:00PM",
-      "case_number": "25-cr-0432",
-      "caption": "USA v. HUGHES-MURCHISON",
-      "judge": "DISTRICT JUDGE MARSTON",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 16B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644132"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 02:30PM",
-      "case_number": "26-cr-0349",
-      "caption": "USA v. CILURSO",
-      "judge": "DISTRICT JUDGE WEILHEIMER",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 7B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?658975"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 04:15PM",
-      "case_number": "25-cv-6341",
-      "caption": "RELIANT INCOME FUND, LLC et al",
-      "judge": "DISTRICT JUDGE WEILHEIMER",
-      "city": "",
-      "courtroom": "Video Conference",
-      "hearing_type": "Settlement Conference",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?645962"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/09/2026 04:15PM",
-      "case_number": "25-cv-6341",
-      "caption": "RELIANT INCOME FUND, LLC et al",
-      "judge": "DISTRICT JUDGE WEILHEIMER",
-      "city": "",
-      "courtroom": "Video Conference",
-      "hearing_type": "Status Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?645962"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/10/2026 09:00AM",
-      "case_number": "26-cr-0155",
-      "caption": "USA v. OLIVER",
-      "judge": "DISTRICT JUDGE SAVAGE",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 9A",
-      "hearing_type": "Jury Trial",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?652607"
     },
     {
       "court": "EDPA",
@@ -322,6 +47,17 @@
     },
     {
       "court": "EDPA",
+      "datetime": "12/10/2026 09:30AM",
+      "case_number": "25-cr-0141",
+      "caption": "USA v. WARREN",
+      "judge": "DISTRICT JUDGE WOLSON",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 12B",
+      "hearing_type": "Jury Trial",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?635924"
+    },
+    {
+      "court": "EDPA",
       "datetime": "12/10/2026 10:00AM",
       "case_number": "12-cr-0097",
       "caption": "USA v. ROBINSON",
@@ -330,17 +66,6 @@
       "courtroom": "Courtroom 10A",
       "hearing_type": "Revocation Superv Rls-FinalHrg",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?459595"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/10/2026 10:00AM",
-      "case_number": "26-cr-0126",
-      "caption": "USA v. ARANA",
-      "judge": "DISTRICT JUDGE WOLSON",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 12B",
-      "hearing_type": "Motion Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651606"
     },
     {
       "court": "EDPA",
@@ -396,17 +121,6 @@
       "courtroom": "Courtroom 11B",
       "hearing_type": "Change of Plea Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?641607"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/10/2026 11:00AM",
-      "case_number": "10-cr-0367",
-      "caption": "USA v. JIMENEZ",
-      "judge": "DISTRICT JUDGE QUINONES ALEJANDRO",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 8B",
-      "hearing_type": "Revocation Superv Rls-FinalHrg",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?393817"
     },
     {
       "court": "EDPA",
@@ -466,6 +180,17 @@
     {
       "court": "EDPA",
       "datetime": "12/10/2026 01:30PM",
+      "case_number": "26-cr-0015",
+      "caption": "USA v. HADIDI",
+      "judge": "MAGISTRATE JUDGE CARLOS",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 5A",
+      "hearing_type": "Arraignment",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648218"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/10/2026 01:30PM",
       "case_number": "26-cr-0218",
       "caption": "USA v. VASQUEZ-BARRIOS",
       "judge": "DISTRICT JUDGE GALLAGHER",
@@ -506,6 +231,17 @@
       "courtroom": "Courtroom 6A",
       "hearing_type": "Sentencing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663663"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/10/2026 02:00PM",
+      "case_number": "26-cr-0126",
+      "caption": "USA v. ARANA",
+      "judge": "DISTRICT JUDGE WOLSON",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 12B",
+      "hearing_type": "Motion Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651606"
     },
     {
       "court": "EDPA",
@@ -553,6 +289,17 @@
     },
     {
       "court": "EDPA",
+      "datetime": "12/11/2026 09:45AM",
+      "case_number": "24-cr-0218",
+      "caption": "USA v. SUDLER",
+      "judge": "DISTRICT JUDGE MARSTON",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 16B",
+      "hearing_type": "Sentencing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?622819"
+    },
+    {
+      "court": "EDPA",
       "datetime": "12/11/2026 10:00AM",
       "case_number": "25-cr-0008",
       "caption": "USA v. LANZO",
@@ -583,17 +330,6 @@
       "courtroom": "Courtroom 12B",
       "hearing_type": "Status Conference/Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664213"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/11/2026 10:30AM",
-      "case_number": "24-cr-0218",
-      "caption": "USA v. SUDLER",
-      "judge": "DISTRICT JUDGE MARSTON",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 16B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?622819"
     },
     {
       "court": "EDPA",
@@ -752,17 +488,6 @@
     {
       "court": "EDPA",
       "datetime": "12/14/2026 09:30AM",
-      "case_number": "26-cv-3717",
-      "caption": "WILLIAMS v. LENOVO (UNITED STA",
-      "judge": "DISTRICT JUDGE MURPHY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom TBD",
-      "hearing_type": "Pretrial Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?655551"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/14/2026 09:30AM",
       "case_number": "26-cr-0031",
       "caption": "USA v. TOUGOUMA",
       "judge": "DISTRICT JUDGE SLOMSKY",
@@ -803,17 +528,6 @@
       "courtroom": "Courtroom 12B",
       "hearing_type": "Sentencing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656494"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/14/2026 10:30AM",
-      "case_number": "25-cr-0460",
-      "caption": "USA v. HERRERA",
-      "judge": "DISTRICT JUDGE HENRY",
-      "city": "Philadelphia",
-      "courtroom": "Philadelphia",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?645271"
     },
     {
       "court": "EDPA",
@@ -891,17 +605,6 @@
       "courtroom": "Courtroom 11B",
       "hearing_type": "Pretrial Conference/Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?660744"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/14/2026 02:30PM",
-      "case_number": "26-cr-0195",
-      "caption": "USA v. BRISTOW",
-      "judge": "DISTRICT JUDGE MCHUGH",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 9B",
-      "hearing_type": "Motion Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?653740"
     },
     {
       "court": "EDPA",
@@ -1005,17 +708,6 @@
     {
       "court": "EDPA",
       "datetime": "12/15/2026 09:30AM",
-      "case_number": "26-cv-1714",
-      "caption": "HANOVER et al v. SAFECO INSURA",
-      "judge": "DISTRICT JUDGE COSTELLO",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 5B",
-      "hearing_type": "Arbitration Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651366"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/15/2026 09:30AM",
       "case_number": "25-cr-0166",
       "caption": "USA v. FERNANDES",
       "judge": "DISTRICT JUDGE GALLAGHER",
@@ -1045,17 +737,6 @@
       "courtroom": "Courtroom 5D",
       "hearing_type": "Arbitration Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650713"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/15/2026 09:30AM",
-      "case_number": "26-cr-0384",
-      "caption": "USA v. BRANSTETTER",
-      "judge": "DISTRICT JUDGE PAPPERT",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 11A",
-      "hearing_type": "Jury Trial",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?660175"
     },
     {
       "court": "EDPA",
@@ -1115,17 +796,6 @@
     {
       "court": "EDPA",
       "datetime": "12/15/2026 10:30AM",
-      "case_number": "25-cr-0268",
-      "caption": "USA v. SINGH",
-      "judge": "DISTRICT JUDGE HENRY",
-      "city": "Easton",
-      "courtroom": "Easton 4th Floor",
-      "hearing_type": "Motion Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?639559"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/15/2026 10:30AM",
       "case_number": "26-cv-2855",
       "caption": "DUNCAN v. CITY OF PHILADELPHIA",
       "judge": "DISTRICT JUDGE SCOTT",
@@ -1137,13 +807,24 @@
     {
       "court": "EDPA",
       "datetime": "12/15/2026 11:00AM",
-      "case_number": "26-cr-0189",
-      "caption": "USA v. SMITH",
+      "case_number": "26-cr-0586",
+      "caption": "USA v. VASQUEZ-GARCIA",
+      "judge": "DISTRICT JUDGE SCOTT",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 13B",
+      "hearing_type": "Change of Plea Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665565"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/15/2026 11:30AM",
+      "case_number": "25-cr-0268",
+      "caption": "USA v. SINGH",
       "judge": "DISTRICT JUDGE HENRY",
       "city": "Easton",
       "courtroom": "Easton 4th Floor",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?653535"
+      "hearing_type": "Motion Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?639559"
     },
     {
       "court": "EDPA",
@@ -1166,6 +847,17 @@
       "courtroom": "Courtroom 16A",
       "hearing_type": "Sentencing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656702"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/15/2026 01:00PM",
+      "case_number": "26-cr-0284",
+      "caption": "USA v. JAMES",
+      "judge": "DISTRICT JUDGE SCOTT",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 13B",
+      "hearing_type": "Motion Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656623"
     },
     {
       "court": "EDPA",
@@ -1324,13 +1016,13 @@
     {
       "court": "EDPA",
       "datetime": "12/16/2026 10:00AM",
-      "case_number": "25-cr-0158",
-      "caption": "USA v. SIMPSON",
-      "judge": "DISTRICT JUDGE PEREZ",
+      "case_number": "24-cv-0615",
+      "caption": "BROWN v. COMMUNITY COLLEGE OF",
+      "judge": "DISTRICT JUDGE PAPPERT",
       "city": "Philadelphia",
-      "courtroom": "Courtroom 10B",
-      "hearing_type": "Competency Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?636297"
+      "courtroom": "Courtroom 11A",
+      "hearing_type": "Motion Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?618772"
     },
     {
       "court": "EDPA",
@@ -1577,6 +1269,17 @@
     {
       "court": "EDPA",
       "datetime": "12/17/2026 10:00AM",
+      "case_number": "18-cr-0214",
+      "caption": "USA v. VAZANELLIS",
+      "judge": "DISTRICT JUDGE BARTLE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 16A",
+      "hearing_type": "Sentencing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?543105"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/17/2026 10:00AM",
       "case_number": "26-cr-0016",
       "caption": "USA v. HAIR",
       "judge": "DISTRICT JUDGE COSTELLO",
@@ -1779,31 +1482,20 @@
       "caption": "KWANSOO LEE DDS PLLC et al v.",
       "judge": "DISTRICT JUDGE HENRY",
       "city": "Philadelphia",
-      "courtroom": "Courtroom TBD",
-      "hearing_type": "Motion Hearing",
+      "courtroom": "Courtroom 8B",
+      "hearing_type": "Evidentiary Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?642707"
     },
     {
       "court": "EDPA",
-      "datetime": "12/17/2026 12:15PM",
-      "case_number": "24-cr-0441",
-      "caption": "USA v. SMITH",
-      "judge": "DISTRICT JUDGE KEARNEY",
+      "datetime": "12/17/2026 11:00AM",
+      "case_number": "25-cv-4842",
+      "caption": "KWANSOO LEE DDS PLLC et al v.",
+      "judge": "DISTRICT JUDGE HENRY",
       "city": "Philadelphia",
-      "courtroom": "Courtroom 6B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?642379"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/17/2026 12:15PM",
-      "case_number": "26-cr-0130",
-      "caption": "USA v. SMITH",
-      "judge": "DISTRICT JUDGE KEARNEY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 6B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651642"
+      "courtroom": "Courtroom TBD",
+      "hearing_type": "Motion Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?642707"
     },
     {
       "court": "EDPA",
@@ -1841,6 +1533,17 @@
     {
       "court": "EDPA",
       "datetime": "12/17/2026 02:00PM",
+      "case_number": "26-cr-0338",
+      "caption": "USA v. PIZZO",
+      "judge": "DISTRICT JUDGE BARTLE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 16A",
+      "hearing_type": "Change of Plea Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?658705"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/17/2026 02:00PM",
       "case_number": "26-cr-0368",
       "caption": "USA v. JACKSON",
       "judge": "CHIEF JUDGE BEETLESTONE",
@@ -1870,28 +1573,6 @@
       "courtroom": "Courtroom 3D",
       "hearing_type": "Settlement Conference",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?654847"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/18/2026 09:30AM",
-      "case_number": "24-cv-0907",
-      "caption": "LAZAR v. CITY OF PHILADELPHIA",
-      "judge": "DISTRICT JUDGE MCHUGH",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 9B",
-      "hearing_type": "Show Cause Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?619499"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/18/2026 09:30AM",
-      "case_number": "26-cr-0538",
-      "caption": "USA v. GUZMAN",
-      "judge": "DISTRICT JUDGE QUINONES ALEJANDRO",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 8B",
-      "hearing_type": "Jury Trial",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664220"
     },
     {
       "court": "EDPA",
@@ -1984,17 +1665,6 @@
     {
       "court": "EDPA",
       "datetime": "12/21/2026 10:00AM",
-      "case_number": "25-cr-0070",
-      "caption": "USA v. GUZMAN",
-      "judge": "DISTRICT JUDGE MURPHY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 3B",
-      "hearing_type": "Pretrial Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?634034"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/21/2026 10:00AM",
       "case_number": "24-cr-0177",
       "caption": "USA v. DEJESUS",
       "judge": "DISTRICT JUDGE YOUNGE",
@@ -2038,17 +1708,6 @@
     },
     {
       "court": "EDPA",
-      "datetime": "12/21/2026 11:30AM",
-      "case_number": "26-cr-0025",
-      "caption": "USA v. HINES",
-      "judge": "DISTRICT JUDGE QUINONES ALEJANDRO",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 8B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648470"
-    },
-    {
-      "court": "EDPA",
       "datetime": "12/21/2026 12:15PM",
       "case_number": "24-cr-0441",
       "caption": "USA v. SPARROW",
@@ -2057,17 +1716,6 @@
       "courtroom": "Courtroom 6B",
       "hearing_type": "Sentencing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?642380"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/21/2026 01:30PM",
-      "case_number": "22-cr-0049",
-      "caption": "USA v. HARS",
-      "judge": "DISTRICT JUDGE DIAMOND",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 14A",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?593817"
     },
     {
       "court": "EDPA",
@@ -2090,6 +1738,17 @@
       "courtroom": "Courtroom 10A",
       "hearing_type": "Plea Agreement Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665852"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/21/2026 02:00PM",
+      "case_number": "23-cr-0489",
+      "caption": "USA v. RODRIGUEZ ANGELES",
+      "judge": "DISTRICT JUDGE KEARNEY",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 6B",
+      "hearing_type": "Revocation Probation-Final Hrg",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?615794"
     },
     {
       "court": "EDPA",
@@ -2203,33 +1862,6 @@
     }
   ],
   "third_circuit": [
-    {
-      "court": "Third Circuit",
-      "date": "2026-12-09",
-      "case_number": "24-3310, 24-3363",
-      "caption": "USA v. Joh Williams",
-      "panel": "CHAGARES, RESTREPO, MONTGOMERY-REEVES",
-      "location_time": "St. Thomas, VI - Courtroom No. 3 / 9:00am",
-      "disposition": "Argued"
-    },
-    {
-      "court": "Third Circuit",
-      "date": "2026-12-09",
-      "case_number": "26-1387",
-      "caption": "Christine Thompson v. Over the Line VI LLC et al",
-      "panel": "CHAGARES, RESTREPO, MONTGOMERY-REEVES",
-      "location_time": "St. Thomas, VI - Courtroom No. 3 / 9:00am",
-      "disposition": "Argued"
-    },
-    {
-      "court": "Third Circuit",
-      "date": "2026-12-09",
-      "case_number": "26-2503",
-      "caption": "Genevieve Whitaker v. Caroline Fawkes et al",
-      "panel": "CHAGARES, RESTREPO, MONTGOMERY-REEVES",
-      "location_time": "",
-      "disposition": "Submitted"
-    },
     {
       "court": "Third Circuit",
       "date": "2026-12-10",
@@ -3307,6 +2939,30 @@
       "location": "Courtroom  5001",
       "city": "",
       "panel": "Panel 02",
+      "judges": ""
+    },
+    {
+      "court": "PA Commonwealth Court",
+      "date": "12/14/2026",
+      "docket_number": "1600  CD 2025",
+      "journal_number": "74-12-2026",
+      "caption": "Divino  Service  Center,  LLC v. DOT",
+      "consideration_type": "CONTINUED",
+      "location": "Courtroom  5001",
+      "city": "",
+      "panel": "Panel 03",
+      "judges": ""
+    },
+    {
+      "court": "PA Commonwealth Court",
+      "date": "12/14/2026",
+      "docket_number": "1565  CD 2025",
+      "journal_number": "75-12-2026",
+      "caption": "Sam's  Collision,  Inc. v. DOT",
+      "consideration_type": "SUBMITTED",
+      "location": "Courtroom  5001",
+      "city": "",
+      "panel": "Panel 03",
       "judges": ""
     },
     {
