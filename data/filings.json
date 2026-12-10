@@ -1,6 +1,2373 @@
 {
-  "generated": "2026-12-10T04:07:12.898249+00:00",
+  "generated": "2026-12-10T19:37:07.357221+00:00",
   "filings": [
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "428 EAL 2026",
+      "caption": "Commonwealth v. Smith, R., Pet.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=428 EAL 2026&dnh=7gsdYVJ127vduiIGyZwv%2BQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "429 EAL 2026",
+      "caption": "Commonwealth v. Denson, A., Pet.",
+      "status": "Active",
+      "filing_date": "12/06/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=429 EAL 2026&dnh=mt1p0XNU65HvIX7vFSlLlg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "430 EAL 2026",
+      "caption": "Wilmer, D., Pet. v. PUC",
+      "status": "Active",
+      "filing_date": "12/06/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=430 EAL 2026&dnh=6%2FwTiZqsi3REK3RnctdhBg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "431 EAL 2026",
+      "caption": "Commonwealth v. Greer, J., Pet.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=431 EAL 2026&dnh=hWjFM6diIrOfCtE%2FUO69ww%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "432 EAL 2026",
+      "caption": "Commonwealth v. Lopez, I., Pet.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=432 EAL 2026&dnh=BYv6TKm23oBEToSY66ZBtg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "723 MAL 2026",
+      "caption": "Commonwealth v. Stennett, D., Pet.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=723 MAL 2026&dnh=WmnRst6Eax7XnUrohdDiwg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "724 MAL 2026",
+      "caption": "Commonwealth v. Dibert, J., Pet.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=724 MAL 2026&dnh=rvlGmF1ICM%2BKaF7ufev1rg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "725 MAL 2026",
+      "caption": "City of Lancaster v. Grivas, I., Pet.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=725 MAL 2026&dnh=8gE4%2FgswT8lv1i6r3M3v8g%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "726 MAL 2026",
+      "caption": "Commonwealth v. Lane, S., Pet.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=726 MAL 2026&dnh=MnvrlYNEyGlRR5lQS%2FTVqw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "728 MAL 2026",
+      "caption": "Purcell, Pet. v. Caples, C.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=728 MAL 2026&dnh=ldUpCVoClpsVEoJ17Psb0Q%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "729 MAL 2026",
+      "caption": "Purcell, Pet. v. Caples, C.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=729 MAL 2026&dnh=tNg76v7oUg5EnEe4FOm%2Fzg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "731 MAL 2026",
+      "caption": "Commonwealth v. Smaniotto, S., Pet.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=731 MAL 2026&dnh=0j31ffZmWiVYFrJQecmTEg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "733 MAL 2026",
+      "caption": "Commonwealth v. Gorman, S., Pet.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=733 MAL 2026&dnh=IKW7gsUCYscwyij3sci89Q%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "734 MAL 2026",
+      "caption": "Commonwealth v. Gorman, S., Pet.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=734 MAL 2026&dnh=%2FPLataHmzaK229fIMQUMgg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "291 MM 2026",
+      "caption": "Soos, D. v. Repella, S., Pet.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=291 MM 2026&dnh=uXa9ZSeWfAhZjg9b95JUqQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "336 WAL 2026",
+      "caption": "Gunabalan, A., Pet. v. Kumar, A.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=336 WAL 2026&dnh=XGWu%2F%2FMm70bQLFJCLc5bjA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "337 WAL 2026",
+      "caption": "Gunabalan, A., Pet. v. Kumar, A.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=337 WAL 2026&dnh=vT3fmNQYnU8LbNEhyQbDOg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "338 WAL 2026",
+      "caption": "Donegal Township, Pet. v. PLRB",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=338 WAL 2026&dnh=tnw6aNklhTmrvez2Q1QHuw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "339 WAL 2026",
+      "caption": "Wright, E., Pet. v. Isenberg, B.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=339 WAL 2026&dnh=vNcO%2FZEAOCkgR%2BdnRqPjmg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "340 WAL 2026",
+      "caption": "Smith, R., et al., Pets. v. Erie Insurance Exchange",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=340 WAL 2026&dnh=y5V3rWH%2BNelkgi1%2FAa0MIw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "341 WAL 2026",
+      "caption": "McCartney, C., Pet. v. Commonwealth (WCAB)",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=341 WAL 2026&dnh=HleCwEU810p22mXJWkM4QA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "342 WAL 2026",
+      "caption": "Commonwealth v. Hardin, J., Pet.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=342 WAL 2026&dnh=DEfv3q87YVR7C%2BzyoYMwbA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Supreme Court",
+      "docket": "143 WM 2026",
+      "caption": "Graham, T., Pet. v. DOT",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=143 WM 2026&dnh=cmmNlycopDI5cFIefKNBsw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3293 EDA 2026",
+      "caption": "In Re: Est. of G. Reiff",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3293 EDA 2026&dnh=C3WGMF8nIbBMP9%2FFisDxiA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3294 EDA 2026",
+      "caption": "In Re: Est. of G. Reiff",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3294 EDA 2026&dnh=rxiJI%2B3KRElgKBYLIyzxzQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3295 EDA 2026",
+      "caption": "Manna, K. v. 9th and Lloyd",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3295 EDA 2026&dnh=R9m5iw%2FMLaalBBXdLEjAEQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3296 EDA 2026",
+      "caption": "Sanchez, C. v. Williams, J.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3296 EDA 2026&dnh=lrEbyVdf3lzp9HCfLjhpqA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3297 EDA 2026",
+      "caption": "Student Loan Solutions v. Buckley, K.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3297 EDA 2026&dnh=4aT1zb3tQhb%2BQa0N7Q5m1Q%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3298 EDA 2026",
+      "caption": "Wintergarden LTD v. E B Mahoney",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3298 EDA 2026&dnh=tgrDIy4l6I5kE1s82QbDNA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3299 EDA 2026",
+      "caption": "Pollydore, M. v. James, J.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3299 EDA 2026&dnh=GbOlhK41kte0JTBpcz%2Fivw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3300 EDA 2026",
+      "caption": "Com. v. Wright, R.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3300 EDA 2026&dnh=6I9%2F%2BfTpqbC3teJWIpssvw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3301 EDA 2026",
+      "caption": "Com. v. Brown-Jordan, D.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3301 EDA 2026&dnh=4CBrVss%2By9pMjLsl41AYqA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3302 EDA 2026",
+      "caption": "Glover, T. v. Olivencia, C.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3302 EDA 2026&dnh=mtwaTaciF1k50kFTJu%2BjHA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3303 EDA 2026",
+      "caption": "Glover, T. v. Olivencia, C.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3303 EDA 2026&dnh=YdqUcT7GMaOEzotbhwE8Yw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3304 EDA 2026",
+      "caption": "In Re: Appeal of R. Mbuli",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3304 EDA 2026&dnh=ozjaL3oWc4bWYKjX6gfMWQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3305 EDA 2026",
+      "caption": "Handa, A. v. Children's Hospital",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3305 EDA 2026&dnh=WoDjs7WirwkvCW5ZRzAO%2FQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3306 EDA 2026",
+      "caption": "Vargas, B. v. Morales, D.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3306 EDA 2026&dnh=5K5izMVQO8kgl3sDQNzkMA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3307 EDA 2026",
+      "caption": "In the Int. of: I.B., Appeal of: I.B.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3307 EDA 2026&dnh=GpMOy3xudkoZOGsq0pvZnw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3308 EDA 2026",
+      "caption": "McCoy, D. v. Ouedraogo, B.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3308 EDA 2026&dnh=RSuNAxBDGnF0YhgMk7U2ow%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3309 EDA 2026",
+      "caption": "In the Int. of: D.M.M, Appeal of D.M.M.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3309 EDA 2026&dnh=wG%2F8Vv13K5JSwGYvK17KeQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3310 EDA 2026",
+      "caption": "Com. v. Haas, C.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3310 EDA 2026&dnh=OdjKq2mWvWGYr9gPeMZViA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3311 EDA 2026",
+      "caption": "Com. v. Klinger, J.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3311 EDA 2026&dnh=dHrdgJBsTTH%2FHCxyBMJPzQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3312 EDA 2026",
+      "caption": "Com. v. Klinger, J.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3312 EDA 2026&dnh=mN07ndFTpedb5iE%2BPO5%2Ftw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3313 EDA 2026",
+      "caption": "Com. v. Young, S.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3313 EDA 2026&dnh=Z1p34AUvT333CDQYUEpggQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3314 EDA 2026",
+      "caption": "Com. v. Stancil, D.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3314 EDA 2026&dnh=yTBc%2FpsgZWd7f2ViBcsk7g%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3315 EDA 2026",
+      "caption": "Com. v. O'Neill, C.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3315 EDA 2026&dnh=zFy%2BBiij44UZQKk4b68Ovw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3316 EDA 2026",
+      "caption": "Com. v. Adams, R.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3316 EDA 2026&dnh=H5iVMmxpMbUYAiBD3sCDYA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3317 EDA 2026",
+      "caption": "Com. v. Adams, R.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3317 EDA 2026&dnh=rVnAMfQY4myjDQZtnC0EOw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3318 EDA 2026",
+      "caption": "In the Int. of: J.M., Appeal of: J.J.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3318 EDA 2026&dnh=4Cfmr1NXfnWc45dCyJJSRg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3319 EDA 2026",
+      "caption": "In the Int of: A.M., Appeal of: J.J.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3319 EDA 2026&dnh=UB5NQ6BMBWUbWhxgw7FP1g%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3320 EDA 2026",
+      "caption": "In the Int of: I.M., Appeal of: J.J.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3320 EDA 2026&dnh=ujJPzu4qWxQZb2ewVJuFpw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3321 EDA 2026",
+      "caption": "In the Int of: J.M., Appeal of: J.J.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3321 EDA 2026&dnh=LxGeBZwGImQx5OluAi3zUQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3322 EDA 2026",
+      "caption": "In the Int. of: C.N., Appeal of: J.L.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3322 EDA 2026&dnh=JsG7mCcO4IkK9hz9cymqxQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3323 EDA 2026",
+      "caption": "In the Int. of: C.A.L.N., Appeal of: J.L.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3323 EDA 2026&dnh=zsTwpvcR50xd0s11imDxsw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3324 EDA 2026",
+      "caption": "Mitchell Commons, LLC. v. H.C. Pody Co.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3324 EDA 2026&dnh=vk2stXHRWgSy%2F2VIFGufuA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3325 EDA 2026",
+      "caption": "In the Int. of: C.N., Appeal of: J.L",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3325 EDA 2026&dnh=us7BTElIyTgmaf4jgLOzmg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3326 EDA 2026",
+      "caption": "In the Int. of: C.X.L.N., Appeal of: J.L",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3326 EDA 2026&dnh=0L1YJ%2F4ZEVovdSbL%2BfbPXQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3327 EDA 2026",
+      "caption": "In Re: A.R.M., Appeal of: S.S.M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3327 EDA 2026&dnh=Aj14fjTna06gfRCAs773Lg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3328 EDA 2026",
+      "caption": "In Re: S.M.M., Appeal of: K.M.W.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3328 EDA 2026&dnh=RVszXWm4gnAIA8g0v5BTvA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3329 EDA 2026",
+      "caption": "Gershenson, S. v. Kraya, L.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3329 EDA 2026&dnh=TBWrBlhHaazksgTOgTyrFA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3330 EDA 2026",
+      "caption": "Scott, L. v. Scott, G.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3330 EDA 2026&dnh=6ObWi2T4MiK1oe3pT4yBeg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3331 EDA 2026",
+      "caption": "Com. v. Talbert, C.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3331 EDA 2026&dnh=amN%2F1gr9w%2Bd0yfay9iQSBw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3332 EDA 2026",
+      "caption": "Com. v. Talbert, C.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3332 EDA 2026&dnh=ARg5RuR5bnxrHiBjUA0woQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3333 EDA 2026",
+      "caption": "Com. v. Witherspoon, J.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3333 EDA 2026&dnh=sxamFTqiisBNsJ40KeH14A%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3334 EDA 2026",
+      "caption": "Com. v. Gomez, E.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3334 EDA 2026&dnh=vxpcoXuvmKRlCnrGYJZFjQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3335 EDA 2026",
+      "caption": "Com. v. Bedford, D.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3335 EDA 2026&dnh=KIC5FmipJ6NSK5R9M1j%2F%2Bg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3336 EDA 2026",
+      "caption": "Com. v. Fofana, H.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3336 EDA 2026&dnh=HoR7b%2BH6ALsQ79HN9TLHFA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3337 EDA 2026",
+      "caption": "Com. v. Savage, M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3337 EDA 2026&dnh=PMxz6t2Cl9sGB938eqzDPQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3338 EDA 2026",
+      "caption": "Com. v. Johnson, S.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3338 EDA 2026&dnh=r8IH9UnFHcbqg3NXFdHk2g%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3339 EDA 2026",
+      "caption": "Com. v. Johnson, S.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3339 EDA 2026&dnh=JyYm0xk0Ys14bmD5J0hGHQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3340 EDA 2026",
+      "caption": "Com. v. Able, M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3340 EDA 2026&dnh=UOXQuLFOGw%2Fk%2BWG076M3aA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3341 EDA 2026",
+      "caption": "Com. v. Able, M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3341 EDA 2026&dnh=RrstfllU9zN9oBhZbqrhOw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3342 EDA 2026",
+      "caption": "Com. v. Able, M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3342 EDA 2026&dnh=X3aLJvBVudfXmgvaKlviEQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3343 EDA 2026",
+      "caption": "Com. v. Able, M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3343 EDA 2026&dnh=nJf2IrnotBpwHU%2FHxRtkNg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3344 EDA 2026",
+      "caption": "Com. v. Jenkins, D.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3344 EDA 2026&dnh=GafiHMChMs8xLng2C9W%2FJA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3345 EDA 2026",
+      "caption": "Com. v. Frias-Sirverio, J.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3345 EDA 2026&dnh=Tmh719kD0pWDpde7S4ew0g%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3346 EDA 2026",
+      "caption": "Com. v. Frias-Sirverio, J.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3346 EDA 2026&dnh=o7IqiSMMzUSF%2FseqYVusew%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3347 EDA 2026",
+      "caption": "Com. v. Wilson-Walker, Z.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3347 EDA 2026&dnh=J2m6mO7eye9FDwuDYaN%2FLg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3348 EDA 2026",
+      "caption": "Com. v. Scott, D.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3348 EDA 2026&dnh=W%2FJc9lPIhSYjs0yLSvtQow%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3349 EDA 2026",
+      "caption": "Com. v. Covington, V.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3349 EDA 2026&dnh=dfkG%2FtaVb7idCBjOMu9FZQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3350 EDA 2026",
+      "caption": "Com. v. Jones, T.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3350 EDA 2026&dnh=owc5QcUKCxrrrb47coUfzg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3351 EDA 2026",
+      "caption": "Com. v. Carter, R.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3351 EDA 2026&dnh=XbQCKTz0ukSAv7bIxRhwcw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3352 EDA 2026",
+      "caption": "Com. v. Giddings, T.",
+      "status": "Closed",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3352 EDA 2026&dnh=WprMj0%2FcO8aCK47OJ0i%2Fqw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3353 EDA 2026",
+      "caption": "Com. v. Ayers, N.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3353 EDA 2026&dnh=X3QN2CAN58WnOVB66p4apg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3354 EDA 2026",
+      "caption": "Com. v. Hilton, S.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3354 EDA 2026&dnh=s5pyss41Nrhkl7Wo4NcY1Q%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3355 EDA 2026",
+      "caption": "Com. v. Coffield, K.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3355 EDA 2026&dnh=O2PVpdcJOY1BsPr3xxSteg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3356 EDA 2026",
+      "caption": "Com. v. Slocum, K.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3356 EDA 2026&dnh=RPD2h61MbI%2BkDvuJX8Risw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3357 EDA 2026",
+      "caption": "Com. v. Gomez, E.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3357 EDA 2026&dnh=tO%2FYcLj18KSwCnifXFSCGA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3358 EDA 2026",
+      "caption": "Com. v. Brown, D.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3358 EDA 2026&dnh=8RMF8gy7rftjGH48r%2B8RiQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3359 EDA 2026",
+      "caption": "Com. v. Rivera, A.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3359 EDA 2026&dnh=cSYEGGXNvun3SOb6MnlPTA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3360 EDA 2026",
+      "caption": "Com. v. Meadows, J.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3360 EDA 2026&dnh=ZViNlBd%2F%2FatgswEG5Qk%2BVw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3361 EDA 2026",
+      "caption": "Com. v. Burke, E.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3361 EDA 2026&dnh=XM3Y7Y19Za%2BO71%2FB4dmnfw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3362 EDA 2026",
+      "caption": "Com. v. Lewis, J.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3362 EDA 2026&dnh=HgsXzfBFuff1gmYediGbqQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3363 EDA 2026",
+      "caption": "Com. v. Gensiak, B.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3363 EDA 2026&dnh=epiE8AszY2nu7JepeTCBjA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3364 EDA 2026",
+      "caption": "Com. v. Gensiak, M.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3364 EDA 2026&dnh=TXoIR39%2B1DYoUD9KmAzmrw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3365 EDA 2026",
+      "caption": "Com. v. Bacon, J.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3365 EDA 2026&dnh=wv8DV%2BU%2BfsugGxQ9LYGhDA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3366 EDA 2026",
+      "caption": "Com. v. Johnson, N.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3366 EDA 2026&dnh=5WYPXeCfC5DCDEk41bdB6Q%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3367 EDA 2026",
+      "caption": "Com. v. Bridges, D.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3367 EDA 2026&dnh=icf8TD6dco7ozARE5L2Utg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3368 EDA 2026",
+      "caption": "Com. v. Bridges, D.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3368 EDA 2026&dnh=buLpnWjT5M%2BmzSPQvX%2BZ2w%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3369 EDA 2026",
+      "caption": "Com. v. Bridges, D.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3369 EDA 2026&dnh=JVnMOO8LYdDTxGbVhU9pVg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3370 EDA 2026",
+      "caption": "Com. v. Pagan, F.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3370 EDA 2026&dnh=2as1Txdz8MN%2BnemCp7gd%2FA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3371 EDA 2026",
+      "caption": "Com. v. Warren, M.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3371 EDA 2026&dnh=QWpOIFlyU1hhl8YMBKzDpA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3372 EDA 2026",
+      "caption": "Com. v. Bates, G.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3372 EDA 2026&dnh=lhAaPwBHvVq1Cez89VO7GA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3373 EDA 2026",
+      "caption": "Com. v. Kennedy, B.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3373 EDA 2026&dnh=%2FLwNUUv%2B3LGpesRgLZVR8Q%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3374 EDA 2026",
+      "caption": "Com. v. Kay, J.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3374 EDA 2026&dnh=yiUlZbUFBiGyQtSbMQyfoQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3375 EDA 2026",
+      "caption": "Richards, H. v. Simmons-Butler, L.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3375 EDA 2026&dnh=9b0KpmWelHxTic4LzGbF%2BQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3376 EDA 2026",
+      "caption": "Guru Nanak v. Singh, J.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3376 EDA 2026&dnh=Nn2giZtJYD5MdbCOOcmIsA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "3377 EDA 2026",
+      "caption": "Dietrich, B. v. Wilkes & McHugh",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3377 EDA 2026&dnh=XsFEkO%2FWSzDusVfTkP6%2B6Q%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "195 EDM 2026",
+      "caption": "Cain, K. v. Main Line Hospitals",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=195 EDM 2026&dnh=14cG1V7f53562lHl4GwIhQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "196 EDM 2026",
+      "caption": "Hunt Refining Company v. Beach, T.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=196 EDM 2026&dnh=VidPnJwI7v4c6TNNsOIhdg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1928 MDA 2026",
+      "caption": "Com. v. Perez, A.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1928 MDA 2026&dnh=IjKLmEXxU0NJ38%2BjtMfHpg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1929 MDA 2026",
+      "caption": "Com. v. Perez, A.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1929 MDA 2026&dnh=vx5NkEl0vxbj87T%2FiUT%2Fow%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1930 MDA 2026",
+      "caption": "Com. v. Perez, A.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1930 MDA 2026&dnh=TPHdzyHjr5vAWy3J9wmrDQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1931 MDA 2026",
+      "caption": "Com. v. Perez, A.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1931 MDA 2026&dnh=PxztaB2dcggkVvUeQiaZGw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1932 MDA 2026",
+      "caption": "Adv. Cooling Tech. v. Accelsius",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1932 MDA 2026&dnh=gnmRAaxF4kRU%2BHl7NEEgFg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1933 MDA 2026",
+      "caption": "Gibbons, G. v. Gibbons, S.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1933 MDA 2026&dnh=8ZGtlRG2UMsqdGqNbHybow%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1934 MDA 2026",
+      "caption": "Clair, B. v. Clair, R., III",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1934 MDA 2026&dnh=O4k9TB3iZSe0ZM4XvrLeog%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1935 MDA 2026",
+      "caption": "Com. v. Kimmel, N.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1935 MDA 2026&dnh=BQO9czF%2Bm7o2jpo83Qw0uQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1936 MDA 2026",
+      "caption": "Com. v. Bradley, D.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1936 MDA 2026&dnh=gr9DNfem8uTpEL7BPCthvA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1937 MDA 2026",
+      "caption": "In Re: M.D.S., an Incapacitated Person",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1937 MDA 2026&dnh=T8iUXUT827ujLsRcZWj2%2BQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1938 MDA 2026",
+      "caption": "Irizarry, C. v. Irizarry, J.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1938 MDA 2026&dnh=VdibsLoIhNsk0fRG8%2F%2B0NA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1939 MDA 2026",
+      "caption": "Com. v. Baker-Tallon, J.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1939 MDA 2026&dnh=thP2YktAfoAj3cc0Lgo34w%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1940 MDA 2026",
+      "caption": "Petermann, J. v. Bhatti, D.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1940 MDA 2026&dnh=n%2B4ubGr90QCk6%2ByEXwhWMg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1941 MDA 2026",
+      "caption": "Com. v. McCawley, N.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1941 MDA 2026&dnh=hti2eFdEKaXboQgho5jtmg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1942 MDA 2026",
+      "caption": "In Re: Estate of Grayson Wilson Mercer, Jr.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1942 MDA 2026&dnh=cZo%2FF2JPHpuHPR2JKmsg%2BQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1943 MDA 2026",
+      "caption": "In Re: Estate of Grayson Wilson Mercer, Jr.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1943 MDA 2026&dnh=DrLZ3JbV3%2B4uq1bMibnWhg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1944 MDA 2026",
+      "caption": "In Re: Estate of Grayson Wilson Mercer, Jr.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1944 MDA 2026&dnh=sm2F7cjvXDI2j17zGAnHnQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1945 MDA 2026",
+      "caption": "Com. v. Solis-De Jesus, L.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1945 MDA 2026&dnh=U2vk3oUvdXveAzRZPcKdxA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1946 MDA 2026",
+      "caption": "Com. v. Bracero, F.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1946 MDA 2026&dnh=cpASfKIWqt7MnFDGVZciVQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1947 MDA 2026",
+      "caption": "Com. v. Hoessler, C.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1947 MDA 2026&dnh=neNXkiZwkxPrtZRZDEt%2BOA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1948 MDA 2026",
+      "caption": "Com. v. Kandrot, K.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1948 MDA 2026&dnh=FhFn35XtngpfzJCrl5fqVw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1949 MDA 2026",
+      "caption": "Com. v. Thomas, L., II",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1949 MDA 2026&dnh=wrpyv9huYAJwAvv%2FNm6%2FgQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1950 MDA 2026",
+      "caption": "Magana, T. v. Minnich, K.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1950 MDA 2026&dnh=3eZ9T%2Fk01lpR0USoVW68Fw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1951 MDA 2026",
+      "caption": "Moll, S. v. Thomas, L.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1951 MDA 2026&dnh=rQynmNeSmxq9VT27K8vGHg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1952 MDA 2026",
+      "caption": "Com. v. Sanchez-Gallegos, S.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1952 MDA 2026&dnh=NljWGZ%2BqN9VTyH4EoIu2dw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1953 MDA 2026",
+      "caption": "Com. v. Bell, J., Jr.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1953 MDA 2026&dnh=daYR9WM5sdFCnzdYxv4cJQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1954 MDA 2026",
+      "caption": "Com. v. Carter, C.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1954 MDA 2026&dnh=r81PEx%2Biks8iPDxnw9Tmww%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1955 MDA 2026",
+      "caption": "Com. v. McCarthy, P.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1955 MDA 2026&dnh=wKzxFsgGRXx7aQken4MSLQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1956 MDA 2026",
+      "caption": "Com. v. Sorokaput, P.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1956 MDA 2026&dnh=8tJ%2BE90TFTKFk8J42xnJMg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1957 MDA 2026",
+      "caption": "Garcia-Batista, J. v. Basulto, F.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1957 MDA 2026&dnh=UuHqp85j3QiibqALgV%2BbKg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1958 MDA 2026",
+      "caption": "Doster, J. v. Gile, R.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1958 MDA 2026&dnh=8l2A90ba327c87Ovb1xG7A%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1959 MDA 2026",
+      "caption": "Com. v. Colarusso, R.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1959 MDA 2026&dnh=XCaSFPY6BfoJtG6YMwsr2A%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1960 MDA 2026",
+      "caption": "Com. v. Hairston, L.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1960 MDA 2026&dnh=rIAWQ7qB2Y5jzOn%2FFi5J9g%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1961 MDA 2026",
+      "caption": "Com. v. Hairston, L.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1961 MDA 2026&dnh=NAynkTEXo7eEdxKAPTlqcg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1962 MDA 2026",
+      "caption": "Com. v. Grant, P.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1962 MDA 2026&dnh=e9kBM2iQ6kIj%2FldHiaJveA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1963 MDA 2026",
+      "caption": "In Re: Est. of: Dodge, M., Deceased",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1963 MDA 2026&dnh=bkpDJNo9YrbgCuA%2FTN7GEA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1964 MDA 2026",
+      "caption": "Kaminski, K. v. Blansett, W.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1964 MDA 2026&dnh=6LHqo2cfJ%2FoZsT1Cbtr5Pw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1965 MDA 2026",
+      "caption": "Com. v. Wilkins, M.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1965 MDA 2026&dnh=Qb1Cg%2FKZa02lF5nvoVgEvA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1966 MDA 2026",
+      "caption": "Com. v. Solt, D.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1966 MDA 2026&dnh=p1Ju4BFLd4sE%2Bh%2FOy5dgjA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1967 MDA 2026",
+      "caption": "Com. v. Solt, D.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1967 MDA 2026&dnh=ySEEL%2B2sPPB0ZpfGzbx06w%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1968 MDA 2026",
+      "caption": "Com. v. Solt, D.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1968 MDA 2026&dnh=hJp33N3zJR8pfP7WxKjinw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1969 MDA 2026",
+      "caption": "Com. v. Solt, D.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1969 MDA 2026&dnh=HUujUlT9Nm%2FsOPev0do3ug%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1970 MDA 2026",
+      "caption": "Com. v. Durn, P.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1970 MDA 2026&dnh=%2BDHHyJvXlbby1PaSgwu8Gw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1971 MDA 2026",
+      "caption": "Com. v. Durn, P.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1971 MDA 2026&dnh=mCIp2AupfJML4hhKsv4jXg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1972 MDA 2026",
+      "caption": "Com. v. Diziki, C.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1972 MDA 2026&dnh=q8x0YR52zMKciMHA%2Fy%2BfaQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1973 MDA 2026",
+      "caption": "Com. v. Dixon, N.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1973 MDA 2026&dnh=SolqfAP3XoK70PLDcGI5mg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1974 MDA 2026",
+      "caption": "Com. v. Harris, L.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1974 MDA 2026&dnh=xWJufKFI5T9z1RyRz5R%2FqA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1975 MDA 2026",
+      "caption": "Com. v. Thompson, B., Jr",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1975 MDA 2026&dnh=2Y%2BIUM08qu3ppQ8ayqtuWA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1976 MDA 2026",
+      "caption": "Arango, F. v. Wade, A.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1976 MDA 2026&dnh=3PbCpU%2B5DOnFHQiFCJNbvw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1977 MDA 2026",
+      "caption": "Com. v. Bennett, J.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1977 MDA 2026&dnh=wu8%2B8MWyKOsF7Dn3%2FrKpiQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1978 MDA 2026",
+      "caption": "Com. v. Bennett, J.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1978 MDA 2026&dnh=GhOmWkATgNRddNim9kMXXg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1979 MDA 2026",
+      "caption": "Com. v. Sheridan, C.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1979 MDA 2026&dnh=E6ENW6EDncJ1r2AG7CJBbw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1980 MDA 2026",
+      "caption": "Com. v. Bryant, T.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1980 MDA 2026&dnh=TwbJpOW0z058om2XxAYZ9w%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1981 MDA 2026",
+      "caption": "Com. v. Santana Del Rosario, M.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1981 MDA 2026&dnh=lF4yUZgwfKfE7EmPYyPi9A%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1982 MDA 2026",
+      "caption": "Com. v. Westmoreland, J.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1982 MDA 2026&dnh=NCEV9xF95cvjjILnuovKAg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1983 MDA 2026",
+      "caption": "Com. v. Deemer, S.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1983 MDA 2026&dnh=nLIl12bcTba089yjTtjzxQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1984 MDA 2026",
+      "caption": "Com. v. Deemer, S.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1984 MDA 2026&dnh=16PFoAVbACoLt2zcLonoDw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1985 MDA 2026",
+      "caption": "Com. v. Laboy, R.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1985 MDA 2026&dnh=OkLiItnpexeN4ameYtfVmg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1986 MDA 2026",
+      "caption": "Com. v. Perez, F.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1986 MDA 2026&dnh=BGqK%2FMDv%2BWsQ4TCiBFN8WA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1987 MDA 2026",
+      "caption": "Com. v. Perez, F.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1987 MDA 2026&dnh=eknMCuFvR%2FXTbiR1XolSZg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1988 MDA 2026",
+      "caption": "Com. v. Bewley, D.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1988 MDA 2026&dnh=Bc0jSyPI9veEyijmyoYNDQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1989 MDA 2026",
+      "caption": "Com. v. Vangosen, R. Jr.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1989 MDA 2026&dnh=ahNL4h7GGTzvIgGsJqlVbg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "102 MDM 2026",
+      "caption": "Com. v. Thomas, L., II",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=102 MDM 2026&dnh=cohr1C5ZsepdTL5wIR7lcA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "103 MDM 2026",
+      "caption": "Perkinson, J. v. Perkinson, M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=103 MDM 2026&dnh=Ev8r7rUQrGWOWr5e%2FxNfIw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "104 MDM 2026",
+      "caption": "Schmouder, V. v. Perkinson, J.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=104 MDM 2026&dnh=Z3Fwk3j9aUvTSQMsstoVGg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "105 MDM 2026",
+      "caption": "Perkinson, J. v. Schmouder, V.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=105 MDM 2026&dnh=LI6395rrTigKS6H4Rts2Og%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "106 MDM 2026",
+      "caption": "Com. v. Anderson, T.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=106 MDM 2026&dnh=XZ3wMQYO8dBjdxW%2FexohpQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1623 WDA 2026",
+      "caption": "Capital One v. Beasley, S.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1623 WDA 2026&dnh=b2aIW6kLh8vbohOmKfYnnA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1624 WDA 2026",
+      "caption": "Ochoa, M. v. Levine, A.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1624 WDA 2026&dnh=1AZQMp9644zPw5lxG%2FOW%2BQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1625 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1625 WDA 2026&dnh=EiuV8fe8%2FBuP92TQWRKbWw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1626 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1626 WDA 2026&dnh=B8sqE%2BmBztKjHtuBI8PoTA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1627 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1627 WDA 2026&dnh=K99%2BIFmAm0Gulhk%2B7ebxew%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1628 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1628 WDA 2026&dnh=wB3ROitQMnkfThsIJ7EeWg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1629 WDA 2026",
+      "caption": "SSB Bank v. Kelly, J.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1629 WDA 2026&dnh=2BG7sKXC05Kzio5U9DIjwQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1630 WDA 2026",
+      "caption": "In the Matter of: S.J.S., Appeal of: J.M.S.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1630 WDA 2026&dnh=BTrCbUo4Ax2hho7eypT1%2Fg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1631 WDA 2026",
+      "caption": "In the Matter of: K.A.W., Appeal of: J.M.S.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1631 WDA 2026&dnh=ror%2B1AoU1Y5uTdALUKWRbw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1633 WDA 2026",
+      "caption": "In Re: Adoption of N.R.F., Appeal of: S.F.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1633 WDA 2026&dnh=SqJfG63IGG%2BnuszqqmRpTA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1634 WDA 2026",
+      "caption": "Adoption of: A.E.F., Appeal of: S.F.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1634 WDA 2026&dnh=oIpKmntyr8HaKtsI8S44yw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1635 WDA 2026",
+      "caption": "Com. v. Rau, A.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1635 WDA 2026&dnh=HMYmHC5469yy8cNpkGdsiA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1636 WDA 2026",
+      "caption": "Com. v. Rudolph, S.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1636 WDA 2026&dnh=ALiq%2F84HBAMrvFPEHXMKnA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1637 WDA 2026",
+      "caption": "Com. v. Blackie, D.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1637 WDA 2026&dnh=%2Fz5OKuKA7h9MeZm1Cp3KFg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1638 WDA 2026",
+      "caption": "Com. v. Maggi, D.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1638 WDA 2026&dnh=zjL5n5hpjZaS5ugwxt9jnA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1639 WDA 2026",
+      "caption": "Com. v. Harris, O.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1639 WDA 2026&dnh=DbYsgSBnEHRtDbIP32S%2FMg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1640 WDA 2026",
+      "caption": "Com. v. Jones, A.",
+      "status": "Closed",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1640 WDA 2026&dnh=v9%2BHPL%2FEfX9BM4MnSqO9NQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1641 WDA 2026",
+      "caption": "Maiden Court v. Castner, P.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1641 WDA 2026&dnh=ULXzm5EsezEI8L%2FMgubAKw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1642 WDA 2026",
+      "caption": "In the Interest of: J.H., Appeal of: G.H.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1642 WDA 2026&dnh=7HlkVBBTU%2F%2FCwUfKhbUVIw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1643 WDA 2026",
+      "caption": "Com. v. Blocken, J.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1643 WDA 2026&dnh=G42z5ZEao0ykDZFdkgIGxA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1644 WDA 2026",
+      "caption": "Com. v. Gibson, A.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1644 WDA 2026&dnh=xN0Fm2J1O%2BKT8KjH7xuMbg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1645 WDA 2026",
+      "caption": "Estate of: Vasil, M., Appeal of: Zedak, C.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1645 WDA 2026&dnh=h%2BCm0w%2FYL3m31h8pde2m%2BQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1646 WDA 2026",
+      "caption": "Nold, H. v. Crucial Dynamics, LLC",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1646 WDA 2026&dnh=qETL5LtHQFIcvJExkJ%2F5GQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1647 WDA 2026",
+      "caption": "Troff, N. v. Spratt, K.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1647 WDA 2026&dnh=qduXVRbq35YhEJIQpCa8%2Bg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1648 WDA 2026",
+      "caption": "Com. v. Backus, J.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1648 WDA 2026&dnh=eWT3l%2FMOsciLNNkOiGBWaw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1649 WDA 2026",
+      "caption": "Sosa, C. v. Pelliccione, M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1649 WDA 2026&dnh=SAySPcEE5Mlk07592JzBrg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1650 WDA 2026",
+      "caption": "Com. v. Beucher, T.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1650 WDA 2026&dnh=v%2FdQ0STJ8XHqmkCasJYJbw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1651 WDA 2026",
+      "caption": "Whetstone, S. v. Warren, T.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1651 WDA 2026&dnh=PD%2Fa097wWzNB7j5JmDIcfA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1652 WDA 2026",
+      "caption": "Com. v. Carter, M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1652 WDA 2026&dnh=IjlJBTMFNBJ6Ax2hgVG5QA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1653 WDA 2026",
+      "caption": "In Re: Change of Name of E.G.M., Appeal of: A.M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1653 WDA 2026&dnh=q1pUOsfQpRNeNC2KmDo1Zg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1654 WDA 2026",
+      "caption": "Happytoad Enterprises v. Austin, K.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1654 WDA 2026&dnh=2LlKTgNPMLVb9fHDgP3oeg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1655 WDA 2026",
+      "caption": "Com. v. Brown, M.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1655 WDA 2026&dnh=nLiorHhgfRkuElnu1KhONw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1656 WDA 2026",
+      "caption": "Steban, S. v. Streshenkoff, A.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1656 WDA 2026&dnh=pWMx2J4czvNMjzCRosLnHQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1657 WDA 2026",
+      "caption": "Com. v. Williams, A.",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1657 WDA 2026&dnh=cZiPO5Qj%2B5T3Cj1Fe5PgyQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1658 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1658 WDA 2026&dnh=wTPUM%2F8qIQtFJBaVLmODBg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1659 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1659 WDA 2026&dnh=71VyOLLe%2FIt3mVsPP0u5rA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1660 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1660 WDA 2026&dnh=7kh1%2FE3vckUAJRGx6cOGbA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1661 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1661 WDA 2026&dnh=%2Bj%2FVQJ0LCuubKX9200L1%2BQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1662 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1662 WDA 2026&dnh=L4qVbPL3YnJFhZy1oqICSw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1663 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1663 WDA 2026&dnh=pAM%2BeKWx9qtacSs2xDQP7A%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1664 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1664 WDA 2026&dnh=FSB%2BQwl2uourFe2IE7l6IA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1665 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1665 WDA 2026&dnh=r4dsaKdITigzwALhnGE82A%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1666 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1666 WDA 2026&dnh=S9%2F%2BTpEVWl3LdRXvcqy%2B9Q%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1667 WDA 2026",
+      "caption": "Constantakis, K. v. Bryan Advisory Services",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1667 WDA 2026&dnh=m1TTSpgCGUa33I6gqogc1w%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1669 WDA 2026",
+      "caption": "In the Interest of: Adkins-Holland, Jajuan, a Minor",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1669 WDA 2026&dnh=fA%2BDiOZC2BGMFW6Q224%2BlQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1670 WDA 2026",
+      "caption": "Interest of:Tigney, D. Appeal of:Tigney, D.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1670 WDA 2026&dnh=R6ASlBd%2BO16OqQ4gF84xZQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1671 WDA 2026",
+      "caption": "Interest of:Tigney, D. Appeal of:Tigney, D.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1671 WDA 2026&dnh=yIIAyifALwB%2FRVSYEHT8aw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1672 WDA 2026",
+      "caption": "Interest of:Tigney, D. Appeal of:Tigney, D.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1672 WDA 2026&dnh=sX%2FIN1M5M7KqCYardRQHVQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1673 WDA 2026",
+      "caption": "Com. v. Butler, A.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1673 WDA 2026&dnh=CL1D%2Fxoa14vJO1SmnLDHaw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1674 WDA 2026",
+      "caption": "Com. v. Shareef, H.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1674 WDA 2026&dnh=APOjrvb3b1pVtaUmMvB09A%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1675 WDA 2026",
+      "caption": "Com. v. Calloway, E.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1675 WDA 2026&dnh=GbiAlIrUAbz%2FTZ%2BNNxQe%2FA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1676 WDA 2026",
+      "caption": "Com. v. Calloway, E.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1676 WDA 2026&dnh=uLH7J83rJaY7fFIrNbaDEg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "1677 WDA 2026",
+      "caption": "Com. v. Calloway, E.",
+      "status": "Active",
+      "filing_date": "12/10/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1677 WDA 2026&dnh=7X%2F2y86Kex8pQMMWAS7gDw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "145 WDM 2026",
+      "caption": "SSB Bank v. Kelly, J.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=145 WDM 2026&dnh=ehoh07VMl%2FrIN6sVmZxqfQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "146 WDM 2026",
+      "caption": "Desrosiers, E. v. Vallor, R.",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=146 WDM 2026&dnh=dk7Mnyedrd3ZgMa7NduqMw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
+      "docket": "147 WDM 2026",
+      "caption": "Vallor, R. v. Desrosiers, E.",
+      "status": "Closed",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=147 WDM 2026&dnh=reb7Ym6uIU2jvBNeSalP%2FQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1877 CD 2026",
+      "caption": "Montgomery Ct. Realty Co., L.P. v. Cheltenham Twp.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1877 CD 2026&dnh=HoFOZYA%2BbNZDcbF8Qo814w%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1878 CD 2026",
+      "caption": "J. D. v. DHS",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1878 CD 2026&dnh=Wv3G%2B8b6d0rPWMWZ%2BR%2Ftmw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1879 CD 2026",
+      "caption": "Pugh, B. v. UCBR",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1879 CD 2026&dnh=CLhVSFYQ7FCoF8%2FGGBSXRg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1880 CD 2026",
+      "caption": "Woodson, S. v. UCBR",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1880 CD 2026&dnh=UkNuSyQxJkDE3cz49wVyoQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1885 CD 2026",
+      "caption": "Kendall, B. v. DEP (OOR)",
+      "status": "Active",
+      "filing_date": "12/05/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1885 CD 2026&dnh=EoSizy5GM5anLiVdi9gw0w%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1886 CD 2026",
+      "caption": "O'Connor, B. v. DHS",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1886 CD 2026&dnh=AmXhfVN4TvsnvF7OJbmzVQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1887 CD 2026",
+      "caption": "Pa. Association of Milk Dealers v. Pa. Milk MB",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1887 CD 2026&dnh=M47JmKSjHMzf%2BI4qfn25Jw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1891 CD 2026",
+      "caption": "Snyder's Logging and Sawmill v. Dept. of L&I",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1891 CD 2026&dnh=RtKxBZyKmRqF87mHQ4OZvA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1892 CD 2026",
+      "caption": "Snyder's Logging and Sawmill v. Dept. of L&I",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1892 CD 2026&dnh=coCr2RVMdRsqu8c4b3KPLA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1893 CD 2026",
+      "caption": "Snyder's Logging and Sawmill v. Dept. of L&I",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1893 CD 2026&dnh=DrbRQwZelTIo8%2FnSHFcTOw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1894 CD 2026",
+      "caption": "Hughes, P. v. DHS",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1894 CD 2026&dnh=vrcOR3RJ1%2BWs0jRg%2FXNtAA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1895 CD 2026",
+      "caption": "Acosta, J. v. Dept. of L&I (OOR)",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1895 CD 2026&dnh=T8jMFz39blxCYHMpW9iyDA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1896 CD 2026",
+      "caption": "Gregory, M. v. Pie Insurance Services (WCAB)",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1896 CD 2026&dnh=p1KpaJPTdTEnuAyvT3Ap0A%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1897 CD 2026",
+      "caption": "Jenkins, C. v. PGC (OOR)",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1897 CD 2026&dnh=kVlQ6lej8wOhgf79Q4smag%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1902 CD 2026",
+      "caption": "Mentor Properties v. City of Phila. et al",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1902 CD 2026&dnh=AQNBDpInyUoPqqiofs2BxA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1906 CD 2026",
+      "caption": "In re: Appeal of Timothy Booth",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1906 CD 2026&dnh=xQYMtVZwlPVC8tGJYQDRcA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1908 CD 2026",
+      "caption": "DHS v. Sher, L. et al (OOR)",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1908 CD 2026&dnh=jtjem%2BwhskfXYMCM3qbKcQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1909 CD 2026",
+      "caption": "Health Partners Plans v. Sher, L. et al (OOR)",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1909 CD 2026&dnh=QL0WgBmPr2ZkFgfkYskNpQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1916 CD 2026",
+      "caption": "Athens Mirco v. UCBR",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1916 CD 2026&dnh=477lDXNfV5VQMxoT7Ojt%2Bg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1922 CD 2026",
+      "caption": "Whitehall Transfer v. ZHB of Allen Twp. et al",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1922 CD 2026&dnh=xzIk%2Bvauzef3rfcLWkShLA%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1923 CD 2026",
+      "caption": "Allen Twp. v. ZHB of Allen Twp. et al",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1923 CD 2026&dnh=r91qgnJXpL4figi%2F63Fu6Q%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "409 FR 2026",
+      "caption": "GPS Services, Inc. v. Com. of Pa.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=409 FR 2026&dnh=VC%2BunrG%2Fkbu4UjL8v4wDug%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "410 FR 2026",
+      "caption": "GPS Services, Inc. v. Com. of PA.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=410 FR 2026&dnh=OwqKdm0XBP3Lqb9nL%2B65Vw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "411 FR 2026",
+      "caption": "GPS Services, Inc. v. Com. of PA",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=411 FR 2026&dnh=UuEjPMqQg1eBDl1Lapr%2BWg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "536 MD 2026",
+      "caption": "Supportive Concepts for Families, Inc. v. ,Pa. Dept of Human Services et al.",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=536 MD 2026&dnh=%2Bh8V6igporK72uMapVYgog%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "537 MD 2026",
+      "caption": "DEP v. Sunoco Pipeline, L.P.",
+      "status": "Active",
+      "filing_date": "12/08/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=537 MD 2026&dnh=64pkdsEXcu2MA90BMDicSw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "538 MD 2026",
+      "caption": "Roberts, J. v. DHS",
+      "status": "Active",
+      "filing_date": "12/09/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=538 MD 2026&dnh=3ewtHfuJXoJWbikc0sbJzw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "549 MD 2026",
+      "caption": "Millings, D. v. SCI Forest",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=549 MD 2026&dnh=uqR4VyoDOxnjSS3xnw3%2Fhw%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "550 MD 2026",
+      "caption": "Thomas, P. v. Cmwlth of Pa. et al",
+      "status": "Active",
+      "filing_date": "12/04/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=550 MD 2026&dnh=7XPwD%2Bk9eiQuRIi36J7iiQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "554 MD 2026",
+      "caption": "LaBryer, L. v. PPB",
+      "status": "Active",
+      "filing_date": "12/07/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=554 MD 2026&dnh=wafzBfL%2FPR3RPDp1ligH9Q%3D%3D"
+    },
     {
       "type": "filing",
       "court": "SCOTUS",
@@ -63,6 +2430,16 @@
     }
   ],
   "opinions": [
+    {
+      "type": "opinion",
+      "court": "PA Supreme Court",
+      "docket": "No. 262 MAL 2026",
+      "caption": "Commonwealth v. Kraeber, J., Pet.",
+      "author": "Per Curiam",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/262MAL2026 - 107029349384438589.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/262MAL2026 - 107029349384438589.pdf"
+    },
     {
       "type": "opinion",
       "court": "PA Supreme Court",
@@ -405,93 +2782,133 @@
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 123 WM 2026",
-      "caption": "Commonwealth v. Barquero Hernandez, E., Pet.",
-      "author": "Per Curiam",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/123WM2026 - 107020498383585625.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/123WM2026 - 107020498383585625.pdf"
+      "court": "PA Superior Court",
+      "docket": "",
+      "caption": "Judgment List",
+      "author": "",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/121026 E.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/121026 E.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 120 WM 2026",
-      "caption": "In Re: Robert Earl Noble",
-      "author": "Per Curiam",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/120WM2026 - 107020492383585312.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/120WM2026 - 107020492383585312.pdf"
+      "court": "PA Superior Court",
+      "docket": "",
+      "caption": "Judgment List",
+      "author": "",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/121026 M.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/121026 M.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 119 WM 2026",
-      "caption": "In Re: Robert Earl Noble",
-      "author": "Per Curiam",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/119WM2026 - 107020483383583702.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/119WM2026 - 107020483383583702.pdf"
+      "court": "PA Superior Court",
+      "docket": "",
+      "caption": "Judgment List",
+      "author": "",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/121026 W.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/121026 W.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 118 WM 2026",
-      "caption": "Johnson, A., Pet. v. Judge, et al.",
-      "author": "Per Curiam",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/118WM2026 - 107020479383583433.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/118WM2026 - 107020479383583433.pdf"
+      "court": "PA Superior Court",
+      "docket": "No. 161 MDA 2026",
+      "caption": "Com. v. Gual, E.",
+      "author": "Bender, P.J.E.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A20034-26o - 107029596384476875.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-A20034-26o - 107029596384476875.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 117 WM 2026",
-      "caption": "Commonwealth v. Gibbons, N., Pet.",
-      "author": "Per Curiam",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/117WM2026 - 107020454383580512.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/117WM2026 - 107020454383580512.pdf"
+      "court": "PA Superior Court",
+      "docket": "No. 718 EDA 2026",
+      "caption": "Com. v. Griffin, T.",
+      "author": "McLaughlin, J.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S33001-26m - 107029422384450703.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S33001-26m - 107029422384450703.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 116 WM 2026",
-      "caption": "Foster, R., Pet. v. CCP of Allegheny County",
-      "author": "Per Curiam",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/116WM2026 - 107020469383582079.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/116WM2026 - 107020469383582079.pdf"
+      "court": "PA Superior Court",
+      "docket": "No. 165 MDA 2026",
+      "caption": "Com. v. Watson, J.",
+      "author": "Bender, P.J.E.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A20044-26m - 107029694384489865.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-A20044-26m - 107029694384489865.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 115 WM 2026",
-      "caption": "Commonwealth v. Roberts, G., Pet.",
-      "author": "Per Curiam",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/115WM2026 - 107020466383581774.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/115WM2026 - 107020466383581774.pdf"
+      "court": "PA Superior Court",
+      "docket": "No. 4 MDA 2026",
+      "caption": "Com. v. Santiago, W.",
+      "author": "Lane, J.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S36026-26m - 107029652384482848.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S36026-26m - 107029652384482848.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 113 WM 2026",
-      "caption": "Anderson, R., Pet. v. Commonwealth, et al.",
-      "author": "Per Curiam",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/113WM2026 - 107020458383580983.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/113WM2026 - 107020458383580983.pdf"
+      "court": "PA Superior Court",
+      "docket": "No. 1570 WDA 2025",
+      "caption": "Com. v. Provost, J.",
+      "author": "Bender, P.J.E.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30038-26m - 107029633384480270.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30038-26m - 107029633384480270.pdf"
     },
     {
       "type": "opinion",
-      "court": "PA Supreme Court",
-      "docket": "No. 599 MAL 2026",
-      "caption": "In the Int. of: C.B.A.-B., Pet of: C.B.A.-B.",
-      "author": "Per Curiam",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Supreme/out/599MAL2026 - 107020234383555568.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Supreme/out/599MAL2026 - 107020234383555568.pdf"
+      "court": "PA Superior Court",
+      "docket": "No. 1531 WDA 2025",
+      "caption": "Christine Lorenz Real Estate v. Lorenz, L.",
+      "author": "Bender, P.J.E.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30045-26m - 107029601384477231.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30045-26m - 107029601384477231.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Superior Court",
+      "docket": "No. 1069 WDA 2025",
+      "caption": "In Re: O'Hara, J. Appeal of: O'Hara, J.",
+      "author": "Bender, P.J.E.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30036-26m - 107029390384445933.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30036-26m - 107029390384445933.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Superior Court",
+      "docket": "No. 1520 WDA 2025",
+      "caption": "Com. v. Sees, N.",
+      "author": "Bender, P.J.E.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30037-26m - 107029577384473614.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30037-26m - 107029577384473614.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Superior Court",
+      "docket": "No. 640 WDA 2025",
+      "caption": "In Re: O'Hara, J. Appeal of: O'Hara, J.",
+      "author": "Bender, P.J.E.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30036-26m - 107029389384445461.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S30036-26m - 107029389384445461.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "PA Superior Court",
+      "docket": "No. 50 WDA 2026",
+      "caption": "In Re: Mason, P., Appeal of: Knox, S.",
+      "author": "Lane, J.",
+      "pub_date": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A18041-26m - 107029482384461544.pdf",
+      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-A18041-26m - 107029482384461544.pdf"
     },
     {
       "type": "opinion",
@@ -925,156 +3342,6 @@
     },
     {
       "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 1336 MDA 2025",
-      "caption": "Com. v. Lukach, J.",
-      "author": "Dubow, J.",
-      "pub_date": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S31028-26m - 107025811384106312.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S31028-26m - 107025811384106312.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 284 WDA 2026",
-      "caption": "Com. v. Holiday, G.",
-      "author": "Bender, P.J.E.",
-      "pub_date": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S34041-26m - 107025746384100797.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S34041-26m - 107025746384100797.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 1633 WDA 2025",
-      "caption": "Com. v. Seaman, M.",
-      "author": "Beck, J.",
-      "pub_date": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S45036-26m - 107025724384096089.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S45036-26m - 107025724384096089.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 384 WDA 2026",
-      "caption": "Com. v. Davis, K.",
-      "author": "Nichols, J.",
-      "pub_date": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S40022-26m - 107025571384081929.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S40022-26m - 107025571384081929.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 112 WDM 2026",
-      "caption": "Com. v. Ciappetta, M.",
-      "author": "Bowes, J.",
-      "pub_date": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-M05004-26m - 107026045384119375.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-M05004-26m - 107026045384119375.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 112 WDM 2026",
-      "caption": "Com. v. Ciappetta, M.",
-      "author": "Dubow, J.",
-      "pub_date": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-M05004-26dm - 107026045384119593.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-M05004-26dm - 107026045384119593.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "",
-      "caption": "Judgment Lists",
-      "author": "",
-      "pub_date": "Mon, 07 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/120726 E.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/120726 E.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "",
-      "caption": "Judgment Lists",
-      "author": "",
-      "pub_date": "Mon, 07 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/120726 M.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/120726 M.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "",
-      "caption": "Judgment Lists",
-      "author": "",
-      "pub_date": "Mon, 07 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/120726 W.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/120726 W.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 643 WDA 2026",
-      "caption": "In Re: X.W.E.M., Appeal of: S.N.P.",
-      "author": "Beck, J.",
-      "pub_date": "Mon, 07 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26044-26o - 107024149383957651.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26044-26o - 107024149383957651.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 643 WDA 2026",
-      "caption": "In Re: X.W.E.M., Appeal of: S.N.P.",
-      "author": "Kunselman, J.",
-      "pub_date": "Mon, 07 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26044-26co - 107024149383957527.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-A26044-26co - 107024149383957527.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 123 WDM 2026",
-      "caption": "Com. v. Smith, D.",
-      "author": "Bowes, J.",
-      "pub_date": "Mon, 07 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-M05006-26o - 107023670383900686.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-M05006-26o - 107023670383900686.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 1575 EDA 2025",
-      "caption": "Com. v. Cancel, D.",
-      "author": "Ford Elliott, P.J.E.",
-      "pub_date": "Mon, 07 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S29033-26m - 107023982383943817.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S29033-26m - 107023982383943817.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 3189 EDA 2025",
-      "caption": "Harp, J. v. Beisswenger, E.",
-      "author": "Beck, J.",
-      "pub_date": "Mon, 07 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A21003-26m - 107023890383931485.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-A21003-26m - 107023890383931485.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Superior Court",
-      "docket": "No. 2616 EDA 2025",
-      "caption": "Com. v. Malinsky, B.",
-      "author": "Beck, J.",
-      "pub_date": "Mon, 07 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-S39028-26m - 107023935383938771.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Superior/out/J-S39028-26m - 107023935383938771.pdf"
-    },
-    {
-      "type": "opinion",
       "court": "PA Commonwealth Court",
       "docket": "216 M.D. 2025",
       "caption": "A. W. Garrett v. Pa. Dept. of Corrections",
@@ -1375,43 +3642,15 @@
     },
     {
       "type": "opinion",
-      "court": "PA Commonwealth Court",
-      "docket": "896 &amp; 1486 C.D. 2024",
-      "caption": "F. Reith &amp; K. Reith v. Lower Milford Twp. ZHB",
-      "author": "Cohn Jubelirer, President Judge ~ Dissenting Opinion by Leavitt, President Judge Emerita",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/896CD24_12-3-2026.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/896CD24_12-3-2026.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Commonwealth Court",
-      "docket": "1274 C.D. 2025",
-      "caption": "W. Moore v. PPB",
-      "author": "McCullough, J.",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1274CD25_12-3-2026.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1274CD25_12-3-2026.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Commonwealth Court",
-      "docket": "72 C.D. 2025",
-      "caption": "B. Washington v. PPB",
-      "author": "Wojcik, J.",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/72CD25_12-3-2026.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/72CD25_12-3-2026.pdf"
-    },
-    {
-      "type": "opinion",
-      "court": "PA Commonwealth Court",
-      "docket": "1261 C.D. 2025",
-      "caption": "K. Kenney v. PPB",
-      "author": "Leavitt, President Judge Emerita",
-      "pub_date": "Thu, 03 Dec 2026 05:00:00 GMT",
-      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1261CD25_12-3-2026.pdf",
-      "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1261CD25_12-3-2026.pdf"
+      "court": "Third Circuit",
+      "docket": "25-3432",
+      "caption": "Guadalupe Garcia v. Attorney General United States of America",
+      "author": "",
+      "pub_date": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253432p.pdf",
+      "guid": "ca3-25-3432-253432p.pdf",
+      "precedential": true,
+      "origin": "Agency"
     },
     {
       "type": "opinion",
@@ -1459,6 +3698,66 @@
       "url": "https://www2.ca3.uscourts.gov/opinarch/242966p.pdf",
       "guid": "ca3-24-2966-242966p.pdf",
       "precedential": true,
+      "origin": "USDC for the District of New Jersey"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-2261",
+      "caption": "USA v. Michael Reynolds",
+      "author": "",
+      "pub_date": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/262261np.pdf",
+      "guid": "ca3-26-2261-262261np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Middle District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-1078",
+      "caption": "Dennis Jackson v. Allstate Indemnity Co.",
+      "author": "",
+      "pub_date": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/261078np.pdf",
+      "guid": "ca3-26-1078-261078np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Western District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-1813",
+      "caption": "USA v. Leon Ford",
+      "author": "",
+      "pub_date": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/251813np.pdf",
+      "guid": "ca3-25-1813-251813np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Western District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-1797",
+      "caption": "Alex Bane v. Ricardo Quiles-Rosa",
+      "author": "",
+      "pub_date": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/251797np.pdf",
+      "guid": "ca3-25-1797-251797np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Eastern District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "23-2468",
+      "caption": "USA v. Richard Fernandez",
+      "author": "",
+      "pub_date": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/232468np.pdf",
+      "guid": "ca3-23-2468-232468np.pdf",
+      "precedential": false,
       "origin": "USDC for the District of New Jersey"
     },
     {
