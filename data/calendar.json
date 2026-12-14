@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T08:33:54.855890+00:00",
+  "generated": "2026-12-14T00:50:58.777337+00:00",
   "edpa": [
     {
       "court": "EDPA",
@@ -418,17 +418,6 @@
       "courtroom": "Courtroom 16A",
       "hearing_type": "Sentencing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656702"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/15/2026 01:00PM",
-      "case_number": "26-cr-0284",
-      "caption": "USA v. JAMES",
-      "judge": "DISTRICT JUDGE SCOTT",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 13B",
-      "hearing_type": "Motion Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656623"
     },
     {
       "court": "EDPA",
@@ -1496,6 +1485,105 @@
       "courtroom": "Courtroom TBD",
       "hearing_type": "Status Conference/Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?661387"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/28/2026 09:30AM",
+      "case_number": "26-cr-0574",
+      "caption": "USA v. DIAZ",
+      "judge": "DISTRICT JUDGE QUINONES ALEJANDRO",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 8B",
+      "hearing_type": "Jury Trial",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664999"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/28/2026 09:30AM",
+      "case_number": "26-cr-0508",
+      "caption": "USA v. SWANSON",
+      "judge": "DISTRICT JUDGE RUFE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 12A",
+      "hearing_type": "Jury Trial",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663453"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/28/2026 09:30AM",
+      "case_number": "26-cr-0508",
+      "caption": "USA v. SWANSON",
+      "judge": "DISTRICT JUDGE RUFE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 12A",
+      "hearing_type": "Jury Trial",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663454"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/28/2026 09:30AM",
+      "case_number": "26-cr-0508",
+      "caption": "USA v. DZIOBCZYNSKI",
+      "judge": "DISTRICT JUDGE RUFE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 12A",
+      "hearing_type": "Jury Trial",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663455"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/28/2026 09:30AM",
+      "case_number": "26-cr-0508",
+      "caption": "USA v. EUSDEN SWANSON",
+      "judge": "DISTRICT JUDGE RUFE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 12A",
+      "hearing_type": "Jury Trial",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663456"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/28/2026 10:30AM",
+      "case_number": "22-cr-0276",
+      "caption": "USA v. GUPPY",
+      "judge": "DISTRICT JUDGE RUFE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 12A",
+      "hearing_type": "Sentencing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?600125"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/28/2026 02:00PM",
+      "case_number": "26-cr-0330",
+      "caption": "USA v. BROWN",
+      "judge": "DISTRICT JUDGE PAPPERT",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 11A",
+      "hearing_type": "Pretrial Conference/Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?658450"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/28/2026 03:00PM",
+      "case_number": "26-cv-1750",
+      "caption": "STERN, ESTATE OF v. MARGERISON",
+      "judge": "DISTRICT JUDGE LEESON",
+      "city": "Allentown",
+      "courtroom": "Cahn 3C",
+      "hearing_type": "Final Pretrial Conference",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651539"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/28/2026 04:00PM",
+      "case_number": "26-cv-2331",
+      "caption": "SERRANO v. ALLENTOWN SCHOOL DI",
+      "judge": "DISTRICT JUDGE LEESON",
+      "city": "Allentown",
+      "courtroom": "Cahn 3C",
+      "hearing_type": "Settlement Conference",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?652731"
     }
   ],
   "third_circuit": [
