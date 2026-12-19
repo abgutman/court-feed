@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T23:41:16.054973+00:00",
+  "generated": "2026-12-19T05:02:59.908210+00:00",
   "filings": [
     {
       "type": "filing",
@@ -130,42 +130,6 @@
     {
       "type": "filing",
       "court": "PA Supreme Court",
-      "docket": "742 MAL 2026",
-      "caption": "Commonwealth v. Santos Hernandez, K., Pet.",
-      "status": "Active",
-      "filing_date": "12/12/2026",
-      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=742 MAL 2026&dnh=Oq3foqwespJ7VfNrbulGdg%3D%3D"
-    },
-    {
-      "type": "filing",
-      "court": "PA Supreme Court",
-      "docket": "743 MAL 2026",
-      "caption": "Commonwealth v. Santos Hernandez, K., Pet.",
-      "status": "Active",
-      "filing_date": "12/12/2026",
-      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=743 MAL 2026&dnh=%2Fv6h4Kq0wGCFn5H%2FnGwE4Q%3D%3D"
-    },
-    {
-      "type": "filing",
-      "court": "PA Supreme Court",
-      "docket": "744 MAL 2026",
-      "caption": "Commonwealth v. Santos Hernandez, K., Pet.",
-      "status": "Active",
-      "filing_date": "12/12/2026",
-      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=744 MAL 2026&dnh=0%2BGIdbeYN7aGPw%2Foe5v3YQ%3D%3D"
-    },
-    {
-      "type": "filing",
-      "court": "PA Supreme Court",
-      "docket": "745 MAL 2026",
-      "caption": "Commonwealth v. Santos Hernandez, K., Pet.",
-      "status": "Active",
-      "filing_date": "12/12/2026",
-      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=745 MAL 2026&dnh=fDFiQ0qIoG2qdCbN6bGbxQ%3D%3D"
-    },
-    {
-      "type": "filing",
-      "court": "PA Supreme Court",
       "docket": "746 MAL 2026",
       "caption": "Commonwealth v. Newman, D., Pet.",
       "status": "Active",
@@ -198,15 +162,6 @@
       "status": "Active",
       "filing_date": "12/14/2026",
       "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=749 MAL 2026&dnh=rg4ZN5xYEOMZP0xVS9gqlw%3D%3D"
-    },
-    {
-      "type": "filing",
-      "court": "PA Supreme Court",
-      "docket": "750 MAL 2026",
-      "caption": "North Coventry Twp., et al. v. Tripodi, J. et al., Pets.",
-      "status": "Active",
-      "filing_date": "12/12/2026",
-      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=750 MAL 2026&dnh=s%2FZEg2cy%2FeE2isQItQ1vkg%3D%3D"
     },
     {
       "type": "filing",
@@ -2183,7 +2138,7 @@
       "type": "filing",
       "court": "PA Commonwealth Court",
       "docket": "1958 CD 2026",
-      "caption": "Wilson, C. et al v. Pa. Opioid Misuse (OOR)",
+      "caption": "Wilson, C. et al. v. PA Opioid Misuse (OOR)",
       "status": "Active",
       "filing_date": "12/16/2026",
       "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1958 CD 2026&dnh=5yvsBrC3Ha5EQljUMypZvQ%3D%3D"
@@ -3500,6 +3455,246 @@
       "pub_date": "Mon, 14 Dec 2026 05:00:00 GMT",
       "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/810CD25ORD_12-14-2026.pdf",
       "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/810CD25ORD_12-14-2026.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-1076",
+      "caption": "Alex Reinig v. RBS Citizens NA",
+      "author": "",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/251076p1.pdf",
+      "guid": "ca3-25-1076-251076p1.pdf",
+      "precedential": true,
+      "origin": "USDC for the Western District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-3533",
+      "caption": "Cameron McCary v. B. Cunningham",
+      "author": "",
+      "pub_date": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253533np.pdf",
+      "guid": "ca3-25-3533-253533np.pdf",
+      "precedential": false,
+      "origin": "USDC for the District of Delaware"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-2936",
+      "caption": "Gandee & Associates Inc v. Virgin Islands Housing Finance Authority",
+      "author": "",
+      "pub_date": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/252936np.pdf",
+      "guid": "ca3-25-2936-252936np.pdf",
+      "precedential": false,
+      "origin": "USDC for the District Court of the Virgin Islands"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-2448",
+      "caption": "Christian Womack v. Warden Canaan USP",
+      "author": "",
+      "pub_date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/262448np.pdf",
+      "guid": "ca3-26-2448-262448np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Middle District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-1249",
+      "caption": "USA v. Edwin Encarnacion",
+      "author": "",
+      "pub_date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/261249np.pdf",
+      "guid": "ca3-26-1249-261249np.pdf",
+      "precedential": false,
+      "origin": "USDC for the District Court of the Virgin Islands"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-3205",
+      "caption": "USA v. Michele Connell",
+      "author": "",
+      "pub_date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253205np.pdf",
+      "guid": "ca3-25-3205-253205np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Western District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-1929",
+      "caption": "Ismael Valdivia v. Old Dominion Freight Line Inc",
+      "author": "",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/261929np.pdf",
+      "guid": "ca3-26-1929-261929np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Middle District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-1627",
+      "caption": "Sallah Abdulla v. Philadelphia Police Department",
+      "author": "",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/261627np.pdf",
+      "guid": "ca3-26-1627-261627np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Eastern District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-1404",
+      "caption": "Irvin Shipley v. Jeffrey Schaeffer",
+      "author": "",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/261404np.pdf",
+      "guid": "ca3-26-1404-261404np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Western District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-1319",
+      "caption": "Igor Desouza v. Director Federal Bureau of Prisons",
+      "author": "",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/261319np.pdf",
+      "guid": "ca3-26-1319-261319np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Western District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-3104",
+      "caption": "USA v. James Casher",
+      "author": "",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253104np.pdf",
+      "guid": "ca3-25-3104-253104np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Middle District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-3046",
+      "caption": "Urve Maggitti v. Bret Binder",
+      "author": "",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253046np.pdf",
+      "guid": "ca3-25-3046-253046np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Eastern District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-2725",
+      "caption": "SEC v. Suyun Gu",
+      "author": "",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/252725np.pdf",
+      "guid": "ca3-25-2725-252725np.pdf",
+      "precedential": false,
+      "origin": "USDC for the District of New Jersey"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-3129",
+      "caption": "Karim Daoud Mahmoud Salem v. Attorney General United States of America",
+      "author": "",
+      "pub_date": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253129np.pdf",
+      "guid": "ca3-25-3129-253129np.pdf",
+      "precedential": false,
+      "origin": "Agency"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-3015",
+      "caption": "White Pine Insurance Company v. Chase's Auto Salvage LLC",
+      "author": "",
+      "pub_date": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/253015np.pdf",
+      "guid": "ca3-25-3015-253015np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Western District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-2326",
+      "caption": "USA v. Eric Clancy",
+      "author": "",
+      "pub_date": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/252326np.pdf",
+      "guid": "ca3-25-2326-252326np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Western District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "24-2034",
+      "caption": "Procter & Gamble U.S. Business Services Co v. Estate of Jeffrey Rolison",
+      "author": "",
+      "pub_date": "Tue, 15 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/242034np.pdf",
+      "guid": "ca3-24-2034-242034np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Middle District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-2619",
+      "caption": "Sonya Giddings v. Sanija-Lanea Aikens",
+      "author": "",
+      "pub_date": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/262619np.pdf",
+      "guid": "ca3-26-2619-262619np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Eastern District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-2459",
+      "caption": "Trenton Tompkins v. Mercer County Jail",
+      "author": "",
+      "pub_date": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/262459np.pdf",
+      "guid": "ca3-26-2459-262459np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Western District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "26-1192",
+      "caption": "Pennsylvania Investment Properties II LP v. Truist Bank",
+      "author": "",
+      "pub_date": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/261192np.pdf",
+      "guid": "ca3-26-1192-261192np.pdf",
+      "precedential": false,
+      "origin": "USDC for the Middle District of Pennsylvania"
     }
   ]
 }
