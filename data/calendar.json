@@ -1,28 +1,6 @@
 {
-  "generated": "2026-12-21T08:49:43.966244+00:00",
+  "generated": "2026-12-21T18:55:16.421512+00:00",
   "edpa": [
-    {
-      "court": "EDPA",
-      "datetime": "12/21/2026 10:00AM",
-      "case_number": "24-cr-0177",
-      "caption": "USA v. DEJESUS",
-      "judge": "DISTRICT JUDGE YOUNGE",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 15B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?621756"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "12/21/2026 11:00AM",
-      "case_number": "24-cr-0324",
-      "caption": "USA v. JAMES",
-      "judge": "DISTRICT JUDGE DIAMOND",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 14A",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?627412"
-    },
     {
       "court": "EDPA",
       "datetime": "12/21/2026 11:00AM",
@@ -250,7 +228,7 @@
       "caption": "USA v. IQBAL",
       "judge": "DISTRICT JUDGE POZOS",
       "city": "Philadelphia",
-      "courtroom": "Courtroom TBD",
+      "courtroom": "Courtroom 8A",
       "hearing_type": "Status Conference/Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?661387"
     },
@@ -638,6 +616,17 @@
       "courtroom": "Courtroom 13B",
       "hearing_type": "Motion Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?637355"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "01/04/2027 03:00PM",
+      "case_number": "21-cr-0172",
+      "caption": "USA v. WILLIAMS",
+      "judge": "CHIEF JUDGE BEETLESTONE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 10A",
+      "hearing_type": "Revocation Superv Rls-FinalHrg",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?584121"
     },
     {
       "court": "EDPA",
