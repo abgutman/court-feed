@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T17:15:33.720804+00:00",
+  "generated": "2026-12-24T21:59:44.336453+00:00",
   "filings": [
     {
       "type": "filing",
@@ -976,6 +976,15 @@
     {
       "type": "filing",
       "court": "PA Superior Court",
+      "docket": "3526 EDA 2026",
+      "caption": "Anwari, M. v. Ghulany, B.",
+      "status": "Active",
+      "filing_date": "12/24/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=3526 EDA 2026&dnh=kvhis9SP6QbO1SiK8RTsbg%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Superior Court",
       "docket": "206 EDM 2026",
       "caption": "Hill, D. v. FMS Phila. Dialysis, LLC",
       "status": "Active",
@@ -1681,7 +1690,7 @@
       "docket": "1982 CD 2026",
       "caption": "Munoz, A. v. UCBR",
       "status": "Active",
-      "filing_date": "12/23/2026",
+      "filing_date": "12/21/2026",
       "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1982 CD 2026&dnh=QHY%2BnHjFPtuK59n2qr3qPw%3D%3D"
     },
     {
@@ -1706,7 +1715,7 @@
       "type": "filing",
       "court": "PA Commonwealth Court",
       "docket": "1987 CD 2026",
-      "caption": "LBT Investment Grp v. Sugarloaf Twp Board of Spvs",
+      "caption": "LBT Investment Group v. Sugarloaf Twp. Board of Supervisors",
       "status": "Active",
       "filing_date": "12/23/2026",
       "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1987 CD 2026&dnh=Jtv%2Fuhy7Ja%2FoMDY%2B1qJkVw%3D%3D"
@@ -1724,7 +1733,7 @@
       "type": "filing",
       "court": "PA Commonwealth Court",
       "docket": "1989 CD 2026",
-      "caption": "Brookmont Hlthcare and Rehabilitation Center v. DHS",
+      "caption": "Heckman, F. v. DHS",
       "status": "Active",
       "filing_date": "12/23/2026",
       "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1989 CD 2026&dnh=%2BkW5ByWSweK5Q3%2Fk%2B18x4A%3D%3D"
@@ -1737,6 +1746,15 @@
       "status": "Active",
       "filing_date": "12/21/2026",
       "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1990 CD 2026&dnh=xxq0uwON7GrTHcVr%2FZsCiQ%3D%3D"
+    },
+    {
+      "type": "filing",
+      "court": "PA Commonwealth Court",
+      "docket": "1994 CD 2026",
+      "caption": "Sanders Family, et al. v. Wash. Cnty Tax Clm Bur",
+      "status": "Active",
+      "filing_date": "12/19/2026",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1994 CD 2026&dnh=6dSZN3Y3BMTnLnnXgF8KzA%3D%3D"
     },
     {
       "type": "filing",
@@ -3058,6 +3076,42 @@
       "pub_date": "Fri, 18 Dec 2026 05:00:00 GMT",
       "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1051CD25_12-18-2026.pdf",
       "guid": "https://www.pacourts.us/assets/opinions/Commonwealth/out/1051CD25_12-18-2026.pdf"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-2220",
+      "caption": "Generic Pharmaceuticals Pricing Antitrust v.",
+      "author": "",
+      "pub_date": "Thu, 24 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/252220p.pdf",
+      "guid": "ca3-25-2220-252220p.pdf",
+      "precedential": true,
+      "origin": "USDC for the Eastern District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "25-2219",
+      "caption": "Generic Pharmaceuticals Pricing Antitrust v.",
+      "author": "",
+      "pub_date": "Thu, 24 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/252219p.pdf",
+      "guid": "ca3-25-2219-252219p.pdf",
+      "precedential": true,
+      "origin": "USDC for the Eastern District of Pennsylvania"
+    },
+    {
+      "type": "opinion",
+      "court": "Third Circuit",
+      "docket": "24-2201",
+      "caption": "USA v. James Williams",
+      "author": "",
+      "pub_date": "Thu, 24 Dec 2026 00:00:00 +0000",
+      "url": "https://www2.ca3.uscourts.gov/opinarch/242201p.pdf",
+      "guid": "ca3-24-2201-242201p.pdf",
+      "precedential": true,
+      "origin": "USDC for the Middle District of Pennsylvania"
     },
     {
       "type": "opinion",
