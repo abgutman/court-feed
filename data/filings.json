@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T17:42:30.443661+00:00",
+  "generated": "2026-12-25T22:49:58.003223+00:00",
   "filings": [
     {
       "type": "filing",
@@ -1466,6 +1466,18 @@
       "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-6414.html",
       "lower_court": "United States Court of Appeals for the Third Circuit",
       "lower_court_docket": "(25-1120)",
+      "case_type": "IFP"
+    },
+    {
+      "type": "filing",
+      "court": "SCOTUS",
+      "docket": "26-6437",
+      "caption": "Karva v. United Sates",
+      "status": "Cert Petition",
+      "filing_date": "12/16/2026",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-6437.html",
+      "lower_court": "United States Court of Appeals for the Third Circuit",
+      "lower_court_docket": "(23-1302)",
       "case_type": "IFP"
     },
     {
