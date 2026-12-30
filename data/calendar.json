@@ -1,16 +1,27 @@
 {
-  "generated": "2026-12-30T11:51:11.798749+00:00",
+  "generated": "2026-12-30T19:29:53.271897+00:00",
   "edpa": [
     {
       "court": "EDPA",
-      "datetime": "12/30/2026 12:00PM",
-      "case_number": "26-cr-0545",
-      "caption": "USA v. WILLIAMS",
-      "judge": "DISTRICT JUDGE KEARNEY",
+      "datetime": "12/30/2026 01:30PM",
+      "case_number": "18-cr-0124",
+      "caption": "USA v. UPSHUR",
+      "judge": "MAGISTRATE JUDGE GOLDNER CINQUANTO",
       "city": "Philadelphia",
-      "courtroom": "Courtroom 6B",
-      "hearing_type": "Pretrial Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664403"
+      "courtroom": "Courtroom 5A",
+      "hearing_type": "Detention Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?541072"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "12/30/2026 01:30PM",
+      "case_number": "18-cr-0124",
+      "caption": "USA v. UPSHUR",
+      "judge": "MAGISTRATE JUDGE GOLDNER CINQUANTO",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 5A",
+      "hearing_type": "Probable Cause Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?541072"
     },
     {
       "court": "EDPA",
@@ -103,13 +114,13 @@
     {
       "court": "EDPA",
       "datetime": "01/04/2027 01:30PM",
-      "case_number": "22-cr-0155",
-      "caption": "USA v. REYES",
-      "judge": "DISTRICT JUDGE DIAMOND",
+      "case_number": "26-cr-0440",
+      "caption": "USA v. MCFIELD",
+      "judge": "MAGISTRATE JUDGE WELLS",
       "city": "Philadelphia",
-      "courtroom": "Courtroom 14A",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?596892"
+      "courtroom": "Courtroom 5A",
+      "hearing_type": "Arraignment",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662139"
     },
     {
       "court": "EDPA",
@@ -165,17 +176,6 @@
       "courtroom": "Courtroom 7B",
       "hearing_type": "Evidentiary Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666647"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "01/05/2027 09:00AM",
-      "case_number": "26-cr-0545",
-      "caption": "USA v. WILLIAMS",
-      "judge": "DISTRICT JUDGE KEARNEY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 6B",
-      "hearing_type": "Jury Trial",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664403"
     },
     {
       "court": "EDPA",
@@ -432,17 +432,6 @@
     },
     {
       "court": "EDPA",
-      "datetime": "01/05/2027 01:00PM",
-      "case_number": "25-cr-0167",
-      "caption": "USA v. LISBY",
-      "judge": "DISTRICT JUDGE SCOTT",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 13B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?636401"
-    },
-    {
-      "court": "EDPA",
       "datetime": "01/05/2027 01:30PM",
       "case_number": "26-cr-0594",
       "caption": "USA v. SANON",
@@ -520,6 +509,28 @@
     },
     {
       "court": "EDPA",
+      "datetime": "01/05/2027 02:30PM",
+      "case_number": "26-cr-0155",
+      "caption": "USA v. OLIVER",
+      "judge": "DISTRICT JUDGE SAVAGE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 9A",
+      "hearing_type": "Change of Plea Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?652607"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "01/05/2027 02:30PM",
+      "case_number": "26-cr-0155",
+      "caption": "USA v. WHITMORE",
+      "judge": "DISTRICT JUDGE SAVAGE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 9A",
+      "hearing_type": "Change of Plea Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?652608"
+    },
+    {
+      "court": "EDPA",
       "datetime": "01/05/2027 03:30PM",
       "case_number": "26-cr-0059",
       "caption": "USA v. GOLDEN",
@@ -528,6 +539,17 @@
       "courtroom": "Courtroom 10A",
       "hearing_type": "Change of Plea Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?649702"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "01/05/2027 03:30PM",
+      "case_number": "26-cv-9743",
+      "caption": "Lopez Lopez v. BLANCHE et al",
+      "judge": "DISTRICT JUDGE RUFE",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 12A",
+      "hearing_type": "Show Cause Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667796"
     },
     {
       "court": "EDPA",
@@ -616,17 +638,6 @@
       "courtroom": "Courtroom 5D",
       "hearing_type": "Arbitration Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?658549"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "01/06/2027 09:30AM",
-      "case_number": "23-cr-0101",
-      "caption": "USA v. FELICIANO-ECHEVARRIA",
-      "judge": "DISTRICT JUDGE KENNEY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 11B",
-      "hearing_type": "Revocation Superv Rls-FinalHrg",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?607208"
     },
     {
       "court": "EDPA",
@@ -1114,17 +1125,6 @@
     },
     {
       "court": "EDPA",
-      "datetime": "01/07/2027 12:15PM",
-      "case_number": "26-cr-0567",
-      "caption": "USA v. MISIANO",
-      "judge": "DISTRICT JUDGE KEARNEY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 6B",
-      "hearing_type": "Pretrial Conference/Hearing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664856"
-    },
-    {
-      "court": "EDPA",
       "datetime": "01/07/2027 01:00PM",
       "case_number": "26-cv-4715",
       "caption": "GIBSON v. BELIEVE HOME CARE LL",
@@ -1280,13 +1280,35 @@
     {
       "court": "EDPA",
       "datetime": "01/08/2027 11:00AM",
-      "case_number": "23-cr-0016",
-      "caption": "USA v. JULIAN",
+      "case_number": "24-cr-0376",
+      "caption": "USA v. REDMOND",
       "judge": "DISTRICT JUDGE SCHMEHL",
       "city": "Reading",
-      "courtroom": "Gateway 5th Floor",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?605011"
+      "courtroom": "Reading 5th Floor",
+      "hearing_type": "Status Conference/Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?628840"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "01/08/2027 11:00AM",
+      "case_number": "24-cr-0376",
+      "caption": "USA v. BENE MARKET LLC",
+      "judge": "DISTRICT JUDGE SCHMEHL",
+      "city": "Reading",
+      "courtroom": "Reading 5th Floor",
+      "hearing_type": "Status Conference/Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?637295"
+    },
+    {
+      "court": "EDPA",
+      "datetime": "01/08/2027 11:00AM",
+      "case_number": "24-cr-0376",
+      "caption": "USA v. SEGURO MEDICO LLC",
+      "judge": "DISTRICT JUDGE SCHMEHL",
+      "city": "Reading",
+      "courtroom": "Reading 5th Floor",
+      "hearing_type": "Status Conference/Hearing",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?637296"
     },
     {
       "court": "EDPA",
@@ -1312,6 +1334,17 @@
     },
     {
       "court": "EDPA",
+      "datetime": "01/08/2027 01:30PM",
+      "case_number": "26-cr-0440",
+      "caption": "USA v. HADDAD",
+      "judge": "MAGISTRATE JUDGE WELLS",
+      "city": "Philadelphia",
+      "courtroom": "Courtroom 5A",
+      "hearing_type": "Arraignment",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662134"
+    },
+    {
+      "court": "EDPA",
       "datetime": "01/08/2027 02:00PM",
       "case_number": "26-cv-2495",
       "caption": "Kalia v. U.S. CITIZENSHIP AND",
@@ -1331,17 +1364,6 @@
       "courtroom": "Courtroom 10A",
       "hearing_type": "Trial Date",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?559805"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "01/11/2027 09:00AM",
-      "case_number": "26-cr-0567",
-      "caption": "USA v. MISIANO",
-      "judge": "DISTRICT JUDGE KEARNEY",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 6B",
-      "hearing_type": "Jury Trial",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664856"
     },
     {
       "court": "EDPA",
@@ -1518,17 +1540,6 @@
       "courtroom": "Courtroom 12A",
       "hearing_type": "Sentencing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?629061"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "01/11/2027 11:00AM",
-      "case_number": "24-cr-0164",
-      "caption": "USA v. POSTELL",
-      "judge": "DISTRICT JUDGE MARSTON",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 16B",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?621380"
     },
     {
       "court": "EDPA",
@@ -1840,17 +1851,6 @@
     },
     {
       "court": "EDPA",
-      "datetime": "01/12/2027 10:00AM",
-      "case_number": "26-cr-0116",
-      "caption": "USA v. CVOLIGA",
-      "judge": "DISTRICT JUDGE SAVAGE",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 9A",
-      "hearing_type": "Sentencing",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651409"
-    },
-    {
-      "court": "EDPA",
       "datetime": "01/12/2027 10:30AM",
       "case_number": "25-cr-0460",
       "caption": "USA v. VEGA-MELENDEZ",
@@ -2079,17 +2079,6 @@
       "courtroom": "Courtroom 5B",
       "hearing_type": "Arbitration Hearing",
       "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659246"
-    },
-    {
-      "court": "EDPA",
-      "datetime": "01/13/2027 09:30AM",
-      "case_number": "23-cv-4583",
-      "caption": "WILLIAMS v. AMERICAN HERITAGE",
-      "judge": "MAGISTRATE JUDGE GOLDNER CINQUANTO",
-      "city": "Philadelphia",
-      "courtroom": "Courtroom 3D",
-      "hearing_type": "Settlement Conference",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?616017"
     },
     {
       "court": "EDPA",
@@ -2519,6 +2508,168 @@
       "date": "2027-01-19",
       "case_number": "25-3187",
       "caption": "USA v. Brian Dagostino, II",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-19",
+      "case_number": "26-1489",
+      "caption": "NLRB v. Hackensack Meridian Health Carrier Clinic",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-19",
+      "case_number": "26-1540",
+      "caption": "Pamela Menear v. Consol Mining Co LLC et al",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-19",
+      "case_number": "26-1554",
+      "caption": "Hackensack Meridian Health Carrier Clinic v. NLRB",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-19",
+      "case_number": "26-1913",
+      "caption": "Lakshmi Arunachalam v. George Pazuniak et al",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-19",
+      "case_number": "26-2186",
+      "caption": "Save Long Beach Island et al  v. Atlantic Shores Offshore Wi",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-20",
+      "case_number": "26-1414",
+      "caption": "Manuel Hernandez Trabanino v. Attorney General United States",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-20",
+      "case_number": "26-1596",
+      "caption": "USA v. Darin Blackburn",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-20",
+      "case_number": "26-1915",
+      "caption": "Robert Edwards et al  v. JBS Souderton Inc",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-20",
+      "case_number": "26-2213",
+      "caption": "Loretta  Codella et al  v. State Farm Fire and Casualty Co",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-21",
+      "case_number": "26-1071",
+      "caption": "Penn Engineering & Manufacturing Corp. v. Peninsula Componen",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-21",
+      "case_number": "26-1216",
+      "caption": "Kenneth Rosellini v. Gary Wilcox et al",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-21",
+      "case_number": "26-1446",
+      "caption": "Cesar Anaya-Palomino v. Attorney General United States of Am",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-21",
+      "case_number": "26-1689",
+      "caption": "John Light v. Colleen Davis et al",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-21",
+      "case_number": "26-1805",
+      "caption": "Penn Engineering & Manufacturing Corp. v. Peninsula Componen",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-22",
+      "case_number": "26-1347",
+      "caption": "Meghan Weisen v. Northumberland County Department of Adult P",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-22",
+      "case_number": "26-1874",
+      "caption": "Caroline Henrich v. Colbys Crew Rescue et al",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-22",
+      "case_number": "26-1998",
+      "caption": "Michael Humphreys v. Assicurazioni Generali SpA et al",
+      "panel": "SHWARTZ, MATEY, MASCOTT",
+      "location_time": "",
+      "disposition": "Submitted"
+    },
+    {
+      "court": "Third Circuit",
+      "date": "2027-01-22",
+      "case_number": "26-2113",
+      "caption": "Akl v. Delaware County Court of Common Pleas et al",
       "panel": "SHWARTZ, MATEY, MASCOTT",
       "location_time": "",
       "disposition": "Submitted"
